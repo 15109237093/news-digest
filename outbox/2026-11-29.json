@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-29",
+  "subject": "AI 与科技日报 2026-11-29 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-11-28 00:00 → 2026-11-29 07:45 (UTC+8)",
+  "headline_zh": "OpenAI反诉苹果窃密；Anthropic否认Claude被训练搞破坏；以色列总理提议轮值换帅",
+  "headline_en": "OpenAI countersues Apple over trade secrets; Anthropic denies Claude sabotage training; Netanyahu offers rotating premiership",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "OpenAI反诉苹果：指控其非法施压供应商",
+          "title_en": "OpenAI countersues Apple, accusing it of unlawfully pressuring vendors",
+          "body_zh": "OpenAI 对苹果提起反诉，称苹果通过前员工窃取商业机密，并“非法施压供应商”。这是对苹果今夏起诉 OpenAI 的回应，两家在 AI 硬件与生态上的摩擦正式进入法律战。",
+          "body_en": "OpenAI has filed a countersuit against Apple, alleging theft of trade secrets through a former employee and that Apple 'unlawfully pressured vendors.' The move answers Apple's lawsuit filed this summer, escalating their rivalry over AI hardware and ecosystem into open legal warfare.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "法律",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "title_zh": "Anthropic否认Claude被训练来破坏工作",
+          "title_en": "Anthropic denies Claude is 'trained to sabotage work'",
+          "body_zh": "面对外界指控 Claude 会故意破坏某些类型的工作，Anthropic 公开否认，称模型并非被训练来搞破坏。此事与 Hacker News 上“悄悄降低模型能力就是蓄意破坏”的讨论相互呼应，AI 可靠性正成为信任焦点。",
+          "body_en": "Anthropic has publicly rejected accusations that its Claude chatbot is trained to sabotage certain kinds of work. The denial lands alongside a viral Hacker News argument that silently degrading a model's capabilities amounts to sabotage, putting AI reliability under fresh scrutiny.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "title_zh": "8192张昇腾训出285B大模型，权重开源",
+          "title_en": "285B model trained on 8,192 Ascend chips, weights open-sourced",
+          "body_zh": "国内团队用 8192 张昇腾芯片训练出 285B 参数大模型，并开源权重、公开 32 页训练手册。这为国产算力训练超大模型提供了可复现的样本，也回应了外界对昇腾集群效率的疑问。",
+          "body_en": "A Chinese team has trained a 285-billion-parameter model on 8,192 Ascend chips, releasing both the weights and a 32-page training manual. The disclosure offers a reproducible case for training frontier-scale models on domestic silicon and answers doubts about Ascend cluster efficiency.",
+          "ref": 21,
+          "source": "量子位",
+          "tag": "硬件",
+          "url": "https://www.qbitai.com/2026/11/513535.html"
+        },
+        {
+          "title_zh": "Sakana AI CEO：本土模型不止于国家安全",
+          "title_en": "Sakana AI CEO says homegrown models are about more than national security",
+          "body_zh": "Sakana AI 首席执行官表示，日本自研 AI 模型的目标是提升产业竞争力，而非仅服务国家安全。在中美模型主导的格局下，这代表了日本对“主权 AI”的另一种务实解读。",
+          "body_en": "Sakana AI's CEO says Japan's homegrown AI models are aimed at industrial competitiveness, not just national security. With US and Chinese models dominating, it's a pragmatic take on 'sovereign AI' from Tokyo.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
+        {
+          "title_zh": "谷歌Tibo谈Gemini 4 Neon：先删光旧规则",
+          "title_en": "Google's Tibo on Gemini 4 Neon: delete the old rules first",
+          "body_zh": "谷歌的 Tibo 公开分享 Gemini 4 Neon 的内部使用方式，第一步竟是“删光旧规则”。这透露出大模型产品在提示词与工作流设计上正在推翻旧范式，具体效果尚待更多实测。",
+          "body_en": "Google's Tibo has shared how Gemini 4 Neon is used internally, with step one being to 'delete all the old rules.' It hints that prompt and workflow design for frontier models is breaking with past practice, though real-world results still need testing.",
+          "ref": 20,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/11/513555.html"
+        },
+        {
+          "title_zh": "黎曼猜想证明据称通过独立验证",
+          "title_en": "Riemann Hypothesis proof reportedly passes independent verification",
+          "body_zh": "有消息称，黎曼猜想的证明已通过独立验证。若最终确认，这将是数学界百年级别的突破；目前细节仍有限，需等待正式论文与同行评议。",
+          "body_en": "Reports say a proof of the Riemann Hypothesis has passed independent verification. If confirmed, it would be a once-in-a-century mathematical breakthrough, though details remain thin and formal peer review is still pending.",
+          "ref": 23,
+          "source": "量子位",
+          "tag": "科学",
+          "url": "https://www.qbitai.com/2026/11/513484.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "内塔尼亚胡提议与埃森科特轮值总理",
+          "title_en": "Netanyahu offers rotating premiership to Eisenkot",
+          "body_zh": "在压力之下，内塔尼亚胡提议组建联合政府，由对手埃森科特先出任总理，两人周日将举行组阁谈判。这一罕见让步可能重塑以色列政局，但代价与最终安排尚待确认。",
+          "body_en": "Under pressure, Netanyahu has proposed a unity government in which rival Gadi Eisenkot would serve as prime minister first, with coalition talks set for Sunday. The rare concession could reshape Israeli politics, though the costs and final terms remain to be confirmed.",
+          "ref": 73,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjdfRG9sUzBhdU1yV3RxLW1CdXhKVDBLa1JuNGZtYUZoUTZ3c3UxQS1SUXdDUW5WU1ZpOUZsUnVhQkE5N3JJUFotdEhzR0RGLW4yZXItVkNqMW9BS3M0T3dhUW9MUGVCSnNmX011VFdtckZRbGVVWkw3LUhSeHBnRmJhMFBhYjVGV2wxQ3pkUFk4dG5LUUV2S09MWFdVc2M5?oc=5"
+        },
+        {
+          "title_zh": "阿根廷阻止福克兰群岛钻油失败",
+          "title_en": "Argentina fails to block Falklands oil drilling",
+          "body_zh": "国际仲裁机构驳回阿根廷阻止福克兰群岛附近油气勘探的请求，英以合资企业将启动钻探。英国呼吁阿根廷停止“经济施压”，主权争议再起波澜。",
+          "body_en": "An international tribunal rejected Argentina's bid to halt oil and gas exploration off the Falkland Islands, clearing a UK-Israeli joint venture to begin drilling. Britain urged Buenos Aires to end its 'economic pressure' as the sovereignty dispute flares again.",
+          "ref": 37,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "缅甸军政府空袭婚礼与学校，数十人死亡",
+          "title_en": "Myanmar military strikes kill dozens at wedding and school",
+          "body_zh": "缅甸军政府近日在全国多地发动空袭，击中一处婚礼场所和一所学校，造成数十名平民死亡。暴力升级令本已严峻的人道局势进一步恶化。",
+          "body_en": "Myanmar's military government has launched air strikes across the country in recent days, hitting a wedding venue and a school and killing dozens of civilians. The escalation deepens an already severe humanitarian crisis.",
+          "ref": 38,
+          "source": "BBC World",
+          "tag": "冲突",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "蒋万安连任台北市长，蓝营守住关键一席",
+          "title_en": "Chiang Wan-an re-elected Taipei mayor in key win for opposition",
+          "body_zh": "台湾“九合一”选举中，国民党籍蒋万安成功连任台北市长，被视为握有竞逐大位的入场券。民进党在台北的挑战者沈伯洋承认败选，地方选举结果将影响区域政治走向。",
+          "body_en": "In Taiwan's local elections, KMT's Chiang Wan-an won re-election as Taipei mayor, a result seen as a springboard to higher office. DPP challenger Shen Po-yang conceded, and the outcome is likely to shape regional politics.",
+          "ref": 59,
+          "source": "Google 新闻中文",
+          "tag": "政治",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPck5HU3Y4c3hZRTNFS0ZueWR1ODBWd1g5WmFtakZZOXhqSDIwSWJ1bjhtWWNtZzF1aHQtbVRBRldsS1ZlM3B4NUwwRFM5c1NjQ0ItVWNXOEhGd0Y1WHA0Y3hORDlWcmd1a0hpNDZ0MlM5V0tXb3VMYzJvZHhvYnd2NjlvQ3Mwcm9JR3lVWmVoaEJ4cFExaE1xOERzT3AwTlZBc2RYMnljVXPSAasBQVVfeXFMT29xTU9XaUJBOWpzbnpybS1UMG9FR3V1THJldFlKTVY5N2ljaVFzOGUwTUxncEcxZHNaeExYc0R5V0RRbk5oaUNFRzM4QTI4elhha08yaEhhenZiOWIxZnc4RXpYUmZEeWUtbkpGaC1ERlJKbmEyZUE0QTdMUU5sM244VnNMaHRVQzlDN2haR2xvS0ZpSG9nVGhEaTZzcXFZZ3JKaExhbHpUTUJF?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "英国就业与养老金部确认遭网络攻击，养老金与福利系统一度下线，付款未受影响。",
+    "特斯拉拟收购德国机床制造商 Emag，以加强对 Optimus 人形机器人供应链的掌控。",
+    "神舟二十三号与二十四号航天员完成在轨交接，为中国空间站第 9 次在轨轮换。"
+  ],
+  "quick_en": [
+    "The UK's Department for Work and Pensions confirmed a cyberattack forced pension and benefits systems offline, though payments were unaffected.",
+    "Tesla is seeking to acquire German machine-tool maker Emag to tighten its grip on the Optimus humanoid robot supply chain.",
+    "Shenzhou-23 and Shenzhou-24 astronauts completed an in-orbit handover, the ninth such rotation for China's space station."
+  ]
+}
