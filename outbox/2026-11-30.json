@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-30",
+  "subject": "AI 与科技日报 2026-11-30 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-11-29 00:00 → 2026-11-30 07:45 (UTC+8)",
+  "headline_zh": "英伟达CEO本周赴国会作证，芯片走私中国案涉9.74亿美元；神舟二十三号携巴基斯坦航天员返回",
+  "headline_en": "Nvidia CEO to testify before Congress as $974M chip-smuggling case surfaces; Shenzhou-23 returns with Pakistani astronaut",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "黄仁勋本周赴国会作证，芯片流向中国成焦点",
+          "title_en": "Jensen Huang to testify before Congress this week",
+          "body_zh": "英伟达CEO黄仁勋本周将分别在众议院多个委员会作证，总法律顾问Tim Teter周三还将出席闭门听证。众议员Ro Khanna表示，他计划就中国如何获得英伟达AI芯片当面质询黄仁勋。",
+          "body_en": "Nvidia CEO Jensen Huang is scheduled to testify before multiple House committees this week, with general counsel Tim Teter also facing a closed-door session on Wednesday. Rep. Ro Khanna said he plans to press Huang on how China obtained Nvidia AI chips.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "地缘",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "title_zh": "四起联邦案件追踪9.74亿美元英伟达芯片流向中国",
+          "title_en": "Four federal cases trace $974M in Nvidia chips to China",
+          "body_zh": "据报道，四起联邦案件共追踪到价值9.74亿美元的英伟达芯片和服务器流入中国。这条走私路线正成为美国出口管制执法与国会听证的核心议题。",
+          "body_en": "Four federal cases have traced $974 million worth of Nvidia chips and servers to China, according to a report. The smuggling route is emerging as a central issue in US export-control enforcement and this week's congressional hearings.",
+          "ref": 3,
+          "source": "Hacker News",
+          "tag": "地缘",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+        },
+        {
+          "title_zh": "近20亿条凭证在公开数据库泄露",
+          "title_en": "Nearly 2B credentials exposed in publicly accessible database",
+          "body_zh": "ExpressVPN研究团队发现一个可公开访问的数据库，其中暴露了近20亿条登录凭证。这是近期规模最大的凭证泄露事件之一，提醒用户尽快更换重要账户密码。",
+          "body_en": "ExpressVPN researchers found a publicly accessible database exposing nearly 2 billion credentials. It is one of the largest credential leaks in recent memory, a reminder to rotate passwords on critical accounts.",
+          "ref": 6,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+        },
+        {
+          "title_zh": "College Board称黑客可能用AI入侵学生账户",
+          "title_en": "College Board says hackers likely used AI to access student accounts",
+          "body_zh": "美国大学理事会（College Board）表示，黑客很可能借助AI手段访问了学生账户。事件凸显AI正被用于降低网络攻击门槛，教育机构的数据安全面临新压力。",
+          "body_en": "The College Board said hackers likely used AI to access student accounts. The incident highlights how AI is lowering the barrier to cyberattacks, putting new pressure on data security at educational institutions.",
+          "ref": 82,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5"
+        },
+        {
+          "title_zh": "杨立昆：仅靠文本训练AI永远达不到人类水平",
+          "title_en": "LeCun: text-only AI training will never reach human-level intelligence",
+          "body_zh": "Meta首席AI科学家杨立昆公开表示，仅靠文本数据训练AI永远无法达到人类水平智能。这一表态延续了他对当前大语言模型路线的质疑，也为多模态和世界模型方向添了一把火。",
+          "body_en": "Meta chief AI scientist Yann LeCun said AI trained only on text will never reach human-level intelligence. His remarks extend his skepticism toward current large-language-model approaches and add fuel to multimodal and world-model research.",
+          "ref": 34,
+          "source": "Google AI 中文检索",
+          "tag": "观点",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95My1xM1hvSlpqNHpqX1lOYXBVRm5Id01vU09XRGRMWUI2OUY5S0tCX0pPcXY5NkdXeVRPNnlOYWRVN2drSGI2ckFqb0dTMTV4RXBIdFpqT0NPNGdsZm5DUEhWZw?oc=5"
+        },
+        {
+          "title_zh": "数学家面对AI解题潮：流泪与不服",
+          "title_en": "Mathematicians grapple with AI's sudden problem-solving surge",
+          "body_zh": "《卫报》报道，AI在数学问题上的接连突破让数学家群体陷入复杂情绪，有人流泪，有人不服。这轮冲击正迫使数学界重新思考研究方式与自身价值。",
+          "body_en": "The Guardian reports that a flurry of AI solutions to math problems has left mathematicians grappling with a mix of tears and defiance. The surge is forcing the field to rethink how research is done and what human mathematicians are for.",
+          "ref": 85,
+          "source": "Google AI 检索",
+          "tag": "前沿",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "神舟二十三号返回，巴基斯坦航天员安全出舱",
+          "title_en": "Shenzhou-23 returns with Pakistani astronaut safely back on Earth",
+          "body_zh": "神舟二十三号载人飞船返回舱成功着陆，张志远、黎家盈和巴基斯坦航天员齐尚·阿里三名航天员安全顺利出舱。阿里在中国空间站的历史性驻留，成为中巴航天合作的一个标志性节点。",
+          "body_en": "China's Shenzhou-23 return capsule landed safely, with astronauts Zhang Zhiyuan, Li Jiaying and Pakistani astronaut Qishan Ali all exiting in good condition. Ali's landmark stay aboard China's Tiangong space station marks a symbolic moment for China-Pakistan space cooperation.",
+          "ref": 58,
+          "source": "Google 新闻中文",
+          "tag": "航天",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tWkVpT2FpSG1KQ3JndUhLYXJrbFBzZF9MLTJYZDF5V1JRZ3puLTJPb1dvWWVhT3dMY0pfRVZJM21xOVFsNHJTazlvUy1MVFpzTGRzY1ZRTG0zTXVIRHNMV2JRczRxUjRqMDRnVFlDTTg?oc=5"
+        },
+        {
+          "title_zh": "西班牙大选：右翼阵营领先，桑切斯被赶下台",
+          "title_en": "Spain election: right-wing bloc ahead, Sánchez voted out",
+          "body_zh": "西班牙大选初步结果显示右翼阵营领先，保守派获胜，但可能需要与极右翼Vox联合执政。现任首相桑切斯被选民赶下台，西班牙政治版图明显右转。",
+          "body_en": "Early results in Spain's election show the right-wing bloc ahead, with conservatives winning but likely needing the far-right Vox to govern. Prime Minister Pedro Sánchez has been ejected by voters, marking a clear rightward shift in Spanish politics.",
+          "ref": 74,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5"
+        },
+        {
+          "title_zh": "瑞士公投放宽武器出口，允许向36个西方国家售武",
+          "title_en": "Switzerland votes to ease arms exports to 36 Western countries",
+          "body_zh": "瑞士公投通过放宽严格武器出口规则，今后可向36个西方国家出售武器，即使这些国家处于战争状态。反对者警告此举威胁瑞士的中立传统。",
+          "body_en": "Swiss voters approved loosening strict arms-export rules, allowing weapons sales to 36 Western countries even if they are at war. Opponents warn the move threatens Switzerland's tradition of neutrality.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "杜特尔特ICC审判开庭，菲律宾家庭寻求正义",
+          "title_en": "Duterte's ICC trial opens as Philippine families seek justice",
+          "body_zh": "菲律宾前总统杜特尔特在国际刑事法院的审判即将开庭，数千名禁毒战争受害者家庭寻求迟来的问责。BBC报道称，受害者回忆“他们一直在杀人”。",
+          "body_en": "The ICC trial of former Philippine President Rodrigo Duterte is set to open, with thousands of families of drug-war victims seeking long-denied accountability. The BBC reports victims recalling that 'they just kept killing.'",
+          "ref": 76,
+          "source": "Google News World",
+          "tag": "社会",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcW9vZUJIdFp1aVNPc3FudEZ2N2VpQkxyeUpBSDhtN1pZNUIwZl82UHFUVHl3NUM1NU5Ic2hBQ3EyRFhwSDRxWklxSEVFQnhJNzJZeXA0dGJfOGRobEtjYkV1TEVXN3RlVlNneU5rcE5UTjhzYktVTFNtcGhsOVlBNFRGR3BfMVhnaWVKTXVxN1hfazFIY2JkZEtUVG40UzI0aWpDZ09xRTllRndn0gGyAUFVX3lxTE9OUjg0Wlp3NGJ4eThGYU1GYkVzZjdjQktIWl9ESFNoMzFSenlLQXBtZ09VcHdLZ191RllVWWFNYUp0a0lxWHBWc19nbTBaSm8xOFQyODM0WG95V05fWFRka1VGdzNtQlJEVkpyT3pVNEhpT0JDbEg0VmNzeDY4WEJnVHpkZlNLbUsxT1Zib1pidWR1Ykk2ZnRvZldZeXdNaGdud19mZ3VPa3RyVzVkOWtJNVE?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "《荒野大镖客2》Steam同时在线破10.5万创新高，正值黑五促销且《GTA 6》暂无PC版。",
+    "RuneScape遭入侵，开发商Jagex确认数百万玩家邮箱等信息泄露，建议尽快改密码。",
+    "英国工作和养老金部（DWP）遭网络攻击，部分服务仍离线，已增派人员应对。"
+  ],
+  "quick_en": [
+    "Red Dead Redemption 2 hit a new Steam concurrent peak of 105,000 during Black Friday sales, with GTA 6 still PC-less.",
+    "RuneScape was breached; developer Jagex confirmed millions of player emails and potentially hashed passwords were exposed and urged password changes.",
+    "The UK's Department for Work and Pensions was hit by a cyberattack, with some services still offline and extra staff deployed."
+  ]
+}
