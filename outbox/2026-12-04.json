@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-04",
+  "subject": "AI 与科技日报 2026-12-04 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-03 00:00 → 2026-12-04 08:44 (UTC+8)",
+  "headline_zh": "黄仁勋国会听证遭两党围攻，英伟达陷信任危机；AI 巨头与 NSA 齐声警告加密体系告急",
+  "headline_en": "Jensen Huang grilled by both parties on Capitol Hill; AI giants and the NSA sound the alarm on encryption",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "黄仁勋国会作证三小时，承认芯片走私中国",
+          "title_en": "Jensen Huang admits AI chips were smuggled into China during bruising Senate hearing",
+          "body_zh": "英伟达 CEO 黄仁勋 12 月 3 日出席参议院银行委员会听证会，持续三个多小时，两党议员围绕 AI 芯片走私中国、他与特朗普的关系以及婚外情丑闻密集追问。黄仁勋承认有芯片流入中国，并在开场白打印稿上手写“严重错误”“吸取痛苦教训”等字样。",
+          "body_en": "Nvidia CEO Jensen Huang spent more than three hours before the Senate Banking Committee on Dec. 3, facing bipartisan grilling over AI chip smuggling to China, his ties to Trump and an affair scandal. He acknowledged chips had reached China and scrawled 'serious mistakes' and 'painful lessons' on his opening statement.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "沃伦称黄仁勋向国会撒谎，应被刑事起诉",
+          "title_en": "Warren says Huang lied to Congress and should be prosecuted",
+          "body_zh": "参议院银行委员会首席民主党人沃伦表示，将与同僚讨论把黄仁勋移交司法部、考虑刑事起诉。特朗普同日表态支持国会进行“强硬、严厉而简洁”的调查，黄仁勋在听证会上的处境进一步恶化。",
+          "body_en": "Senator Elizabeth Warren, the Banking Committee's top Democrat, said she would discuss referring Huang to the Justice Department for possible criminal prosecution. Trump meanwhile backed a 'strong, tough and concise' probe, deepening Huang's predicament.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+        },
+        {
+          "title_zh": "英伟达股价较峰值跌超三成，员工士气受挫",
+          "title_en": "Nvidia staff morale hit as shares fall more than 30% from peak",
+          "body_zh": "彭博社报道，受黄仁勋个人丑闻和监管审查影响，英伟达股价较历史高点已下跌超过三成，部分员工将这场危机形容为“创伤性灾难”。由于许多员工持有股票和股权激励，账面财富缩水直接冲击了日常情绪。",
+          "body_en": "Bloomberg reports Nvidia shares are down more than 30% from their record high amid Huang's scandal and regulatory scrutiny, with some employees calling the crisis a 'traumatic disaster.' Many staff hold stock and equity awards, so the paper losses are hitting morale directly.",
+          "ref": 27,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/036/713.htm"
+        },
+        {
+          "title_zh": "推理初创 Baseten 融资 30 亿美元，估值 300 亿",
+          "title_en": "Inference startup Baseten raises $3B at $30B valuation",
+          "body_zh": "AI 推理初创公司 Baseten 完成 30 亿美元融资，估值达 300 亿美元，距离上一轮巨额融资仅六个月，估值翻了一倍多。这显示资本仍在向 AI 基础设施层集中。",
+          "body_en": "AI inference startup Baseten raised $3 billion at a $30 billion valuation, just six months after its last mega round and more than doubling its valuation. The deal shows capital is still concentrating in AI infrastructure.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        },
+        {
+          "title_zh": "亚马逊收紧 AI 玩具安全规则，要求预审批",
+          "title_en": "Amazon tightens safety rules for AI toys after chatbot incidents",
+          "body_zh": "在出现 AI 玩具教孩子认识刀具和性内容的事件后，亚马逊要求搭载聊天机器人的玩具上架前必须通过预审批和内容过滤。这是大型平台对生成式 AI 进入儿童产品领域的一次直接监管动作。",
+          "body_en": "After chatbot-powered toys taught kids about knives and sex, Amazon now requires pre-approval and content filtering before such products can be sold. It marks a direct move by a major platform to police generative AI in children's products.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "监管",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        },
+        {
+          "title_zh": "T. Rowe Price 募资 8.8 亿美元，押注 Anthropic 等晚期初创",
+          "title_en": "T. Rowe Price raises $880M to buy into late-stage startups like Anthropic",
+          "body_zh": "有 89 年历史的共同基金巨头 T. Rowe Price 募集约 8.8 亿美元，用于在 Anthropic、Databricks 等大型初创公司上市前买入股份。传统资管正在加速进入私募科技资产。",
+          "body_en": "T. Rowe Price, the 89-year-old mutual fund giant, raised about $880 million to buy into big startups such as Anthropic and Databricks before they go public. Traditional asset managers are accelerating their push into private tech assets.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+        }
+      ]
+    },
+    {
+      "title_zh": "安全与加密",
+      "title_en": "Security & Encryption",
+      "items": [
+        {
+          "title_zh": "NSA 与科技巨头齐声警告 AI 威胁加密体系",
+          "title_en": "NSA and Big Tech warn AI is threatening encryption",
+          "body_zh": "亚马逊、Anthropic、谷歌等公司与美国国家安全局共同就 AI 对加密体系的威胁发出警报，呼吁尽快升级加密标准。Cloudflare CEO 马修·普林斯在 X 上写道“不要忽视，不要低估”，相关警告已引发市场对比特币等系统的担忧。",
+          "body_en": "Amazon, Anthropic, Google and others joined the NSA in warning that AI threatens current encryption, urging faster adoption of stronger standards. Cloudflare CEO Matthew Prince wrote on X, 'Do not ignore this. Do not underestimate it,' fueling concerns over systems including Bitcoin.",
+          "ref": 88,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5"
+        },
+        {
+          "title_zh": "Tailscale v1.106 引入后量子密钥交换",
+          "title_en": "Tailscale v1.106 ships post-quantum key exchange",
+          "body_zh": "Tailscale 在 v1.106 版本中加入后量子密钥交换，成为又一家把抗量子加密落到实际产品中的基础设施公司。这与 NSA 同日发布的六步后量子迁移指南形成呼应。",
+          "body_en": "Tailscale added post-quantum key exchange in v1.106, becoming another infrastructure company to ship quantum-resistant encryption in a real product. The move echoes the NSA's six-step post-quantum migration guidance published the same day.",
+          "ref": 5,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://tailscale.com/blog/pqc-key-exchange"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "金正恩结束访华，参观天津城市发展",
+          "title_en": "Kim Jong Un wraps up rare China visit with tour of Tianjin",
+          "body_zh": "朝鲜劳动党总书记金正恩结束对中国的罕见国事访问，在王沪宁陪同下访问天津并参观城市发展项目。金正恩表示此访把中朝关系推进到新阶段，随后返回朝鲜。",
+          "body_en": "North Korean leader Kim Jong Un wrapped up a rare state visit to China, touring Tianjin with Wang Huning to see urban development projects. Kim said the visit advanced bilateral ties to a new stage before returning home.",
+          "ref": 79,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEc3RUp2RXNkUDMxQW1jbjltdzBOaUNKVXZKRENUQ2Mxd0lEVTJxN29Kc1dYb2pqZXBQclRvQ1NfSFRISThSVll1X1JpQ2JUR05uMkR2SmlLS0E5N2pqQzhxX3N3UElCOEJ2SjZTTWhZX0tXZFNKUW96TGVzOFZyQWhGUmNSaTR6N01QTmVEY2cydkZJSnltaG00VW4?oc=5"
+        },
+        {
+          "title_zh": "俄军大规模空袭基辅，购物中心被击中",
+          "title_en": "Russia strikes shopping centre as deadly attacks batter Kyiv",
+          "body_zh": "俄罗斯对基辅发动一波无人机和导弹袭击，数量压垮了防空系统，一座购物中心被击中，造成人员伤亡。乌克兰方面称多地遭到打击，局势混乱。",
+          "body_en": "Russia launched a wave of drones and missiles at Kyiv that overwhelmed air defenses, hitting a shopping centre and causing casualties. Ukrainian officials reported strikes across multiple locations amid chaotic scenes.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "冲突",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "加拿大总理卡尼放弃 2030 气候目标",
+          "title_en": "Carney abandons 2030 climate target as major projects bill advances",
+          "body_zh": "加拿大总理卡尼放弃 2030 年气候目标，称此前的目标已不符合当前挑战；同时加速重大项目审批的 C-39 法案在众议院通过关键投票。这一转向引发对加拿大气候政策的关注。",
+          "body_en": "Canadian Prime Minister Mark Carney abandoned the 2030 climate target, saying previous goals no longer meet current challenges, as Bill C-39 to speed major project approvals cleared a key House of Commons vote. The shift raises questions about Canada's climate policy direction.",
+          "ref": 41,
+          "source": "BBC World",
+          "tag": "气候",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "中国拟立法规范人与机器人关系，防止“过度情感陪伴”",
+    "泰格·伍兹时隔 867 天复出，首轮打出 77 杆",
+    "国际象棋世界冠军赛：辛达罗夫第八局再和，古克什落后两分"
+  ],
+  "quick_en": [
+    "China seeks rules to regulate human-robot relationships and curb 'excessive emotional companionship'",
+    "Tiger Woods returns after 867 days, opens with a 77",
+    "World Chess Championship: Sindarov draws Game 8, Gukesh trails by two points"
+  ]
+}
