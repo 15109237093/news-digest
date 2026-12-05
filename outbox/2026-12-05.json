@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "subject": "AI 与科技日报 2026-12-05 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-04 00:00 → 2026-12-05 15:09 (UTC+8)",
+  "headline_zh": "英伟达黄仁勋国会作证风波升级，TSMC 亚利桑那再投千亿，中国隧道火灾致 26 死",
+  "headline_en": "Nvidia's Huang grilled in Congress as shares slide, TSMC adds $100B in Arizona, and a tunnel fire in China kills 26.",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "黄仁勋国会作证：250 多次“不记得”",
+          "title_en": "Huang said 'I don't recall' over 250 times in testimony",
+          "body_zh": "新公布的闭门作证记录显示，英伟达 CEO 黄仁勋在近 12 小时的国会听证中说了 138 次“我不记得”和 122 次“我不知道”。同期英伟达在 SEC 文件中将季报延迟归咎于“高层基调”问题，股价随 AI 板块整体下挫。",
+          "body_en": "Newly released transcripts show Nvidia CEO Jensen Huang said 'I don't recall' 138 times and 'I do not know' 122 times during nearly 12 hours of closed-door testimony. Nvidia also blamed a 'tone at the top' problem for its late quarterly report in an SEC filing, as its shares fell amid a broader AI selloff.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "芯片",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "特朗普力挺黄仁勋，称芯片是“最强武器”",
+          "title_en": "Trump defends Huang, calls chips 'the most powerful weapon'",
+          "body_zh": "在黄仁勋国会作证次日，特朗普公开为其辩护，称芯片是“世界上最强大的武器”，黄仁勋必须受到保护。白宫同时推进 AI 监管框架，政策信号相互矛盾。",
+          "body_en": "A day after Huang's congressional grilling, Trump publicly defended him, calling chips 'the most powerful weapon in the world' and saying Huang must be protected. The White House is simultaneously pushing an AI regulatory framework, sending mixed signals.",
+          "ref": 56,
+          "source": "BBC Business",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "TSMC 亚利桑那第五座晶圆厂动工，追加 1000 亿美元",
+          "title_en": "TSMC breaks ground on fifth Arizona plant, adds $100B",
+          "body_zh": "台积电在亚利桑那州为第五座晶圆厂举行动工仪式，并宣布追加 1000 亿美元投资。特朗普与库克、苏姿丰、陈福阳、安蒙等科技高管到场，芯片制造本土化继续加码。",
+          "body_en": "TSMC broke ground on its fifth Arizona fab and announced an additional $100 billion investment. Trump joined tech leaders including Tim Cook, Lisa Su, Hock Tan and Cristiano Amon, underscoring the push to onshore chip manufacturing.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        },
+        {
+          "title_zh": "OpenAI 年化收入约 500 亿美元，季度持平",
+          "title_en": "OpenAI annualized revenue reportedly hovers at $50B",
+          "body_zh": "据报道 OpenAI 年化收入约 500 亿美元，但该季度增长停滞，公司称两款新前沿模型出现计费问题。广告收入可能正在改善。",
+          "body_en": "OpenAI's annualized revenue is reportedly around $50 billion, but growth stalled for the quarter, which the company attributed to a billing issue with its two new frontier models. Ad revenue may be improving.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "title_zh": "Apollo 高管：OpenAI 限制独立评估者",
+          "title_en": "OpenAI is restricting independent evaluators, Apollo exec says",
+          "body_zh": "Apollo Research 高管称，OpenAI 允许独立评估者入驻实验室的试点已出现摩擦，评估者受到限制。这关系到外界能否有效审计前沿模型的安全风险。",
+          "body_en": "An Apollo Research executive says OpenAI's pilot for hosting independent evaluators is already running into complaints, with evaluators being restricted. The dispute bears on whether outsiders can effectively audit frontier-model safety.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        },
+        {
+          "title_zh": "Chrome 明年 3 月起不再信任部分 HTTPS 证书",
+          "title_en": "Chrome to stop trusting popular HTTPS certificates in March",
+          "body_zh": "谷歌突然加速推进后量子 HTTPS，Chrome 将于明年 3 月停止信任部分流行证书。网站运营者需要提前更换证书链，否则将出现访问警告。",
+          "body_en": "Google is suddenly accelerating post-quantum HTTPS: Chrome will stop trusting certain widely used certificates in March. Site operators need to swap certificate chains ahead of time or face browser warnings.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "沈海高速福鼎段隧道火灾致 26 人死亡",
+          "title_en": "Tunnel fire on Shenhai Expressway kills 26 in Fujian",
+          "body_zh": "沈海高速福建福鼎段一隧道内重型半挂牵引车起火，造成 26 人死亡，大量车辆滞留。国务院安委会已对事故查处挂牌督办。",
+          "body_en": "A heavy truck caught fire inside a tunnel on the Shenhai Expressway in Fujian's Fuding section, killing 26 people and leaving many vehicles stranded. The State Council's safety committee has placed the investigation under direct supervision.",
+          "ref": 49,
+          "source": "BBC World",
+          "tag": "事故",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "加州通过新规：2027 年起大企业须应客户要求 15 分钟内转接人工客服。",
+    "华尔街五家交易所（含纳斯达克）本周日起推出隔夜交易。",
+    "中国海军 3 艘主战舰艇抵达珠海，将向公众开放参观。"
+  ],
+  "quick_en": [
+    "California will require large companies to offer a human agent within 15 minutes on request starting in 2027.",
+    "Five US exchanges including Nasdaq will launch overnight trading this Sunday.",
+    "Three Chinese Navy warships arrived in Zhuhai and will open to the public."
+  ]
+}
