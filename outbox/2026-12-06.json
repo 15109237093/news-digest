@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-06",
+  "subject": "AI 与科技日报 2026-12-06 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-05 00:00 → 2026-12-06 14:57 (UTC+8)",
+  "headline_zh": "OpenAI与Anthropic称发现互联网加密弱点；宁德隧道火灾致26死；英伟达CEO国会作证多次称不记得",
+  "headline_en": "OpenAI and Anthropic flag crypto weaknesses; China tunnel fire kills 26; Nvidia CEO tells Congress 'I do not recall'",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "OpenAI与Anthropic称发现互联网加密弱点",
+          "title_en": "OpenAI and Anthropic say they found weaknesses in internet cryptography",
+          "body_zh": "两家公司发布联合声明，称各自独立发现了支撑互联网安全的密码学弱点，问题出在当前加密体系的数学基础上。它们表示已立即向美国政府及相关方披露，但强调这“不构成迫在眉睫的威胁”。",
+          "body_en": "OpenAI and Anthropic issued a joint statement saying they had separately identified weaknesses in the cryptography underpinning internet security, baked into the mathematics of current systems. They said they disclosed the findings immediately to the US government and others, but stressed the flaws are 'not an immediate threat.'",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "title_zh": "谷歌Antigravity周活突破500万",
+          "title_en": "Google's Antigravity hits 5 million weekly active users",
+          "body_zh": "谷歌DeepMind工程师瓦伦·莫汉在X上宣布，Antigravity周活跃用户已突破500万，官方将为所有用户重置Gemini额度以庆祝。该平台已支持香港、澳门用户直接访问，Gemini 4 Hydrogen面向免费及AI Plus套餐开放。",
+          "body_en": "Google DeepMind engineer Varun Mohan announced on X that Antigravity has passed 5 million weekly active users, and the company will reset Gemini quotas for all users to mark the milestone. The platform now supports Hong Kong and Macau users without changing account regions, with Gemini 4 Hydrogen available on free and AI Plus tiers.",
+          "ref": 29,
+          "source": "IT之家",
+          "tag": "产品",
+          "url": "https://www.ithome.com/1/037/679.htm"
+        },
+        {
+          "title_zh": "微软发布MAI Transcribe 2.5语音识别模型",
+          "title_en": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
+          "body_zh": "微软AI团队推出MAI Transcribe 2.5，称其为语音识别的新前沿。官方未在摘要中披露具体基准数据，但该发布延续了微软自研MAI系列模型的节奏。",
+          "body_en": "Microsoft's AI team released MAI Transcribe 2.5, billed as a new frontier in speech recognition. The announcement did not include specific benchmark figures, but continues Microsoft's push with its in-house MAI model family.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "模型",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        },
+        {
+          "title_zh": "MSRA开源Agent框架，单bash跑赢官方Harness",
+          "title_en": "Microsoft Research Asia open-sources agent framework that beats official harnesses with a single bash",
+          "body_zh": "微软亚洲研究院开源了一套新的Agent框架，据量子位报道，仅用一个bash脚本就在评测中跑赢了御三家的官方Harness。这为Agent工具链的轻量化提供了新思路。",
+          "body_en": "Microsoft Research Asia has open-sourced a new agent framework that, according to QbitAI, outperforms the official harnesses of three major vendors using just a single bash script. The release offers a lighter-weight approach to agent tooling.",
+          "ref": 23,
+          "source": "量子位",
+          "tag": "开源",
+          "url": "https://www.qbitai.com/2026/12/515599.html"
+        },
+        {
+          "title_zh": "YouTube停止向“完全AI生成”曲目支付订阅分成",
+          "title_en": "YouTube cuts 'fully AI' tracks from subscription payouts",
+          "body_zh": "YouTube宣布，完全由AI生成的音乐曲目将不再参与订阅收入分成，但并未下架或完全取消其变现资格。此举被视为平台在AI音乐泛滥与创作者利益之间划出的第一道明确界线。",
+          "body_en": "YouTube said fully AI-generated music tracks will no longer share in subscription revenue, though it stopped short of removing them or fully demonetizing the content. The move marks one of the platform's first clear lines between AI music and creator payouts.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "title_zh": "FBI警告黑客用自主AI攻击政府与关键基础设施",
+          "title_en": "FBI warns hackers are using autonomous AI to attack government and critical infrastructure",
+          "body_zh": "据The Hacker News报道，FBI发出警告称，黑客正利用自主AI代理对政府和关键基础设施发动攻击。这标志着AI驱动的网络攻击从概念验证走向实际威胁。",
+          "body_en": "The FBI warned that hackers are deploying autonomous AI agents to attack government and critical infrastructure, according to The Hacker News. The alert signals that AI-driven cyberattacks are moving from proof-of-concept to a real threat.",
+          "ref": 88,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "沈海高速福鼎段隧道火灾致26人死亡",
+          "title_en": "Tunnel fire on Shenhai Expressway in Fujian kills 26",
+          "body_zh": "沈海高速福建福鼎段隧道内一辆半挂车起火，造成26人死亡，遇难者均为同一辆客车上的乘客。生还者称客车驾驶员未在起始阶段打开车门组织逃生，两名驾驶员和售票员后自行逃离，涉事客运公司成立一年半已被罚29次。",
+          "body_en": "A semi-trailer caught fire inside a tunnel on the Shenhai Expressway in Fuding, Fujian, killing 26 people, all passengers on the same bus. Survivors said the bus driver did not open the doors early to let people escape, and the two drivers and a conductor fled on their own; the bus company has been fined 29 times in 18 months.",
+          "ref": 63,
+          "source": "Google 新闻中文",
+          "tag": "事故",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0FwdEdCdnJVaFRtTGd3SF90UXBFUGVvd3ZMVEtsTTFadGJfcEhjWHAxcVRDRTBxNnJHSlBuUWRpV2lTUlV3enBKZ2Ezdk51N0ppeUpWQjI0cE92NktCMm9XTVdPLThnWE5ER0N2WnMzYkczRFRpWUx3OUlCV1dlbXNwS3AyQQ?oc=5"
+        },
+        {
+          "title_zh": "英伟达CEO黄仁勋国会作证138次称“不记得”",
+          "title_en": "Nvidia CEO Jensen Huang says 'I do not recall' 138 times in congressional testimony",
+          "body_zh": "英伟达CEO黄仁勋在闭门国会作证中138次表示“不记得”、122次表示“不知道”，Ars Technica梳理了其多次尴尬时刻。次日特朗普公开为黄仁勋辩护，称芯片是“世界上最强大的武器”，黄仁勋必须受到保护。",
+          "body_en": "Nvidia CEO Jensen Huang said 'I do not recall' 138 times and 'I don't know' 122 times during closed-door congressional testimony, with Ars Technica cataloguing his stumbles. The next day, Trump defended Huang, calling chips 'the most powerful weapon in the world' and saying the CEO must be protected.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "地缘",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "title_zh": "伊朗革命卫队称在霍尔木兹海峡击中5艘油轮",
+          "title_en": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
+          "body_zh": "伊朗革命卫队宣称在霍尔木兹海峡击中5艘油轮，并称这些油轮发生爆炸。同日，美军一架F-16在霍尔木兹海峡附近坠毁，飞行员获救，初步迹象显示可能是美军误击己方战机。",
+          "body_en": "Iran's Revolutionary Guards claimed to have hit five oil tankers in the Strait of Hormuz, saying the vessels exploded. The same day, a US F-16 crashed near the strait; the pilot was rescued, and initial indications suggest the jet may have been hit by friendly fire.",
+          "ref": 79,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
+        },
+        {
+          "title_zh": "巴基斯坦俾路支省矿区遭袭致8死，含3名外国人",
+          "title_en": "Militant attack on Pakistan mine kills 8, including 3 foreigners",
+          "body_zh": "巴基斯坦俾路支省Reko Diq矿业项目遭武装分子袭击，造成至少8人死亡，其中包括3名外国人，另有数十人被扣为人质。人质解救工作已结束，尚无组织宣称负责。",
+          "body_en": "Militants attacked the Reko Diq mining project in Balochistan, Pakistan, killing at least eight people including three foreigners and taking dozens hostage. The hostage rescue operation has ended; no group has claimed responsibility.",
+          "ref": 43,
+          "source": "BBC World",
+          "tag": "安全",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "中国航展珠海开幕，C919首次以在役身份亮相",
+          "title_en": "China airshow opens in Zhuhai; C919 debuts in service",
+          "body_zh": "第十六届中国国际航空航天博览会12月7日在珠海开幕，南方航空C919“大美湾区号”飞抵珠海金湾机场，首次以在役运营身份参加中国航展。本届航展首设海上装备区，湖北舰靠泊珠海港口，055型万吨大驱183舰正式命名为“珠海舰”。",
+          "body_en": "The 16th China International Aviation and Aerospace Exhibition opens in Zhuhai on December 7. China Southern's C919 'Greater Bay Area' arrived at Zhuhai Jinwan Airport, marking the jet's first appearance at the show in active service. This edition adds a maritime equipment zone, with the Hubei ship docking in Zhuhai and the 10,000-ton Type 055 destroyer 183 formally named 'Zhuhai.'",
+          "ref": 31,
+          "source": "IT之家",
+          "tag": "产业",
+          "url": "https://www.ithome.com/1/037/676.htm"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "美国军方对胡德堡枪击案凶手执行枪决，系1961年以来美军首次执行死刑。",
+    "英国军情六处负责人警告AI带来的“认知战”风险，称与俄罗斯冲突并非“不可逆转”。",
+    "联合国教科文组织将“中餐”等60项非遗列入名录。"
+  ],
+  "quick_en": [
+    "The US military executed the Fort Hood attacker by firing squad, its first execution since 1961.",
+    "The head of UK MI6 warned of AI-driven 'cognitive warfare,' saying conflict with Russia is not 'inexorable.'",
+    "UNESCO added 60 items, including Chinese cuisine, to its intangible cultural heritage list."
+  ]
+}
