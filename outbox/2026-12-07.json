@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-07",
+  "subject": "AI 与科技日报 2026-12-07 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-06 00:00 → 2026-12-07 15:33 (UTC+8)",
+  "headline_zh": "以色列政坛变天，埃森科特宣布组阁；胡塞无人机袭击利雅得地标；YouTube 对 AI 音乐断供",
+  "headline_en": "Eisenkot moves to replace Netanyahu; Houthi drone hits Riyadh's Faisaliah Tower; YouTube demonetizes AI music",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "YouTube 对 AI 生成音乐停止变现",
+          "title_en": "YouTube demonetizes AI-generated music",
+          "body_zh": "YouTube 宣布在其平台上对 AI 生成音乐停止广告变现，此前 Tidal、Deezer 已把大部分全 AI 音乐移出分成池。平台同时上线肖像检测工具，用于标记盗用歌手声音的 AI 模仿者。",
+          "body_en": "YouTube is cutting AI-generated music out of its ad revenue pool, following Tidal and Deezer in purging fully AI-made tracks from royalty payouts. It is also rolling out a likeness-detection tool to flag AI imitators of artists' voices.",
+          "ref": 10,
+          "source": "The Verge",
+          "tag": "版权",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        },
+        {
+          "title_zh": "李开复：中国 AI 将靠低价规模普及",
+          "title_en": "Kai-Fu Lee: China's AI will win on scale and low prices",
+          "body_zh": "零一万物 CEO 李开复对日经表示，美国 AI 像 iPhone 靠高利润，中国 AI 像 Android 靠规模普及。他称中国 AI 投资不足美国 10%，性能落后 6 至 12 个月，DeepSeek 的目标也不是最顶尖模型。",
+          "body_en": "Zero One Everything CEO Kai-Fu Lee told Nikkei that US AI is an iPhone-style high-margin play while China's is an Android-style scale play. He said Chinese AI investment is under 10% of America's and trails by 6-12 months in performance, and that DeepSeek isn't chasing the top model either.",
+          "ref": 20,
+          "source": "IT之家",
+          "tag": "产业",
+          "url": "https://www.ithome.com/1/038/014.htm"
+        },
+        {
+          "title_zh": "加州或成首个为强 AI 模型立标准的州",
+          "title_en": "California may become first state to set standards for powerful AI models",
+          "body_zh": "据 NPR 报道，加州正推进立法，可能成为美国第一个对强大 AI 模型设定强制性标准的州。若通过，将为联邦层面迟迟未动的 AI 监管提供州级样本。",
+          "body_en": "NPR reports California is advancing legislation that could make it the first US state to require standards for powerful AI models. If passed, it would give state-level shape to AI oversight that Washington has yet to deliver.",
+          "ref": 76,
+          "source": "Google AI 检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjJ0R1k4V3JsZjdZSTV3Mng1bGU4VnBxbTc2NTMwZlZRRTNEN3prWXpfeHBJVUQyVGpFSE5vb2VZbmFZMm9pdTFfMGZtSFdHNDB1V3U4SVhteDNRcWRJM0RCQmtNWS1tYVpkZHlOOEMteW1TTWlJdEdpbWhwaDlUODNHYkNJNE9uUE04T2pzZThBNlh6elhoZE9YQ1JWLWlOMTNRcXRqYnllbnNlSXpBODdqZTE5bllXZmY3bkxGSVBOQQ?oc=5"
+        },
+        {
+          "title_zh": "美国 NSA 考虑限制 AI 辅助密码学研究",
+          "title_en": "NSA weighs restrictions on AI-powered cryptography work",
+          "body_zh": "路透独家称，美国国家安全局正在权衡是否限制 AI 辅助的密码学研究。背景是外界担心 AI 可能加速破解现有加密体系，比特币社区已因此出现防御性动作。",
+          "body_en": "Reuters reports exclusively that the NSA is weighing restrictions on AI-assisted cryptography research. The move comes amid fears that AI could speed up breaking existing encryption, a worry already prompting defensive moves in the Bitcoin community.",
+          "ref": 74,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5"
+        },
+        {
+          "title_zh": "Mistral 发布物理基础模型 Crashtral",
+          "title_en": "Mistral releases Crashtral physics foundation model",
+          "body_zh": "法国 AI 公司 Mistral 发布名为 Crashtral 的物理基础模型，官方页面将其定位为碰撞动力学方向。这是欧洲大模型厂商向工程仿真等垂直场景延伸的一步。",
+          "body_en": "French AI firm Mistral released a physics foundation model called Crashtral, framed on its site around crash dynamics. It marks a step by a European model maker into vertical engineering-simulation territory.",
+          "ref": 73,
+          "source": "Google AI 检索",
+          "tag": "模型",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5"
+        },
+        {
+          "title_zh": "Anything 关停 AI 建站产品，用户被导向 Replit",
+          "title_en": "Anything shuts its AI app builder, points users to Replit",
+          "body_zh": "氛围编程创业公司 Anything 在估值达到 1 亿美元一年后，关停了其 AI 应用构建器，并建议客户迁移到竞争对手 Replit。这是 AI 编程工具赛道洗牌的又一例证。",
+          "body_en": "Vibe-coding startup Anything has shut down its AI app builder a year after hitting a $100M valuation, telling customers to migrate to rival Replit. It's another sign of consolidation in the AI coding tool market.",
+          "ref": 1,
+          "source": "TechCrunch",
+          "tag": "创业",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "埃森科特宣布可组建以色列新政府",
+          "title_en": "Eisenkot says he is ready to form a new Israeli government",
+          "body_zh": "以色列前总参谋长、正直党领导人甘地·埃森科特宣布已具备组阁条件，走向少数派政府，距取代内塔尼亚胡一步之遥。内塔尼亚胡表示将竭力推翻新政府，组阁仍面临挑战。",
+          "body_en": "Former IDF chief of staff Gadi Eisenkot, leader of the Yashar party, said he is ready to form a minority government, putting him a step from replacing Benjamin Netanyahu. Netanyahu vowed to fight the new government, and challenges remain before it is sworn in.",
+          "ref": 33,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "胡塞无人机击中利雅得费萨尔iah 大厦",
+          "title_en": "Houthi drone strikes Riyadh's Faisaliah Tower",
+          "body_zh": "据路透、纽约时报等报道，也门胡塞武装的无人机击中了利雅得地标费萨尔iah 大厦，并袭击了沙特一度假岛屿的发电厂。这是胡塞对沙特本土目标的一次高调升级。",
+          "body_en": "Drones from Yemen's Houthis struck Riyadh's landmark Faisaliah Tower and a power plant on a Saudi resort island, according to Reuters and The New York Times. It marks a high-profile escalation against targets inside Saudi Arabia.",
+          "ref": 68,
+          "source": "Google News World",
+          "tag": "冲突",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
+        },
+        {
+          "title_zh": "以军空袭加沙打死哈马斯军事首领",
+          "title_en": "Israeli strike kills Hamas military chief in Gaza",
+          "body_zh": "据 NPR 和 AP 报道，以色列对加沙的空袭打死了哈马斯军事部门负责人及另外三人。以方称此人曾参与绑架并扣押以军士兵奥龙·沙乌尔的遗体。",
+          "body_en": "An Israeli strike in Gaza killed Hamas's military chief and three others, per NPR and AP. Israel said the slain commander took part in the abduction and holding of IDF soldier Oron Shaul's body.",
+          "ref": 71,
+          "source": "Google News World",
+          "tag": "冲突",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnhNb1cySFZhVG9zOHE3VFBaYm00RzU5ZnF4czlmazFXMW5jcjkwUzNnNGkwblJvWjI0cXJza3FnZXZZSDVkMkNhNVBZUnFEOEdGeTR2NTBKemVycTdNNG1KR1VJd2IyOU1sODlPRXhoT2ZQZ3dqdjNsWng5aHpfR2VEcC1lSzJWOXZ5R2F5djBMdExlOE5GdGFR?oc=5"
+        },
+        {
+          "title_zh": "曼城财务违规案 958 页裁决全文公布",
+          "title_en": "Premier League publishes 958-page Manchester City verdict",
+          "body_zh": "英超公布独立委员会对曼城财务违规指控的 958 页完整裁决，涉及“伪装注资”和“不可靠证人”等认定。这份文件是本赛季笼罩曼城案的最新进展。",
+          "body_en": "The Premier League published the full 958-page decision of an independent commission into Manchester City's financial breaches, citing findings on 'disguised funding' and 'unreliable witnesses.' It's the latest installment in the case hanging over the season.",
+          "ref": 49,
+          "source": "The Guardian Sport",
+          "tag": "体育",
+          "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "美国司法部长布兰奇在多个周日节目中为英伟达辩护，称其未犯罪。",
+    "美国军方称霍尔木兹附近被击落的 F-16 是友军误伤，飞行员弹射后被无人机艇救起。",
+    "华尔街 23 小时交易在亚洲时段启动，亚洲投资者可在本地工作时间交易美股。"
+  ],
+  "quick_en": [
+    "US Attorney General Todd Blanche defended Nvidia on Sunday shows, saying he doesn't think the company committed any crimes.",
+    "The US military said an F-16 downed near Hormuz was a friendly-fire incident; the pilot ejected and was rescued by a drone boat.",
+    "Wall Street's new 23-hour trading kicked off in Asia, letting investors there trade US shares during their own working day."
+  ]
+}
