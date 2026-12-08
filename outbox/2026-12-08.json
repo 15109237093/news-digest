@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-08",
+  "subject": "AI 与科技日报 2026-12-08 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-07 00:00 → 2026-12-08 10:01 (UTC+8)",
+  "headline_zh": "英伟达黄仁勋丑闻拖累财报；Linux 曝 21 年防火墙漏洞；以色列反对派发起组阁投票",
+  "headline_en": "Nvidia's Huang scandal delays filing; 21-year-old Linux firewall bypass revealed; Israel's Eisenkot gambles on ousting Netanyahu",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "英伟达因黄仁勋丑闻推迟财报，股价续跌",
+          "title_en": "Nvidia delays financial filing over Huang affair, shares fall further",
+          "body_zh": "英伟达称，与黄仁勋私情相关的财务报告内部控制存在“重大缺陷”，因此推迟提交财报，股价进一步下跌。公司首席律师蒂姆·泰特上周在国会作证时披露了相关情况。",
+          "body_en": "Nvidia said it found \"material weaknesses\" in internal controls over financial reporting tied to CEO Jensen Huang's affair, delaying its filing and pushing shares lower. The company's top lawyer, Tim Teter, disclosed details to Congress last week.",
+          "ref": 38,
+          "source": "BBC World",
+          "tag": "市场",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "英伟达与北京的秘密协议助中国 AI 实验室追赶",
+          "title_en": "Nvidia's secret deal with Beijing helped Chinese AI labs catch up",
+          "body_zh": "DeepSeek 表示，其在 2024 年训练前沿大模型时使用了受英伟达与中国政府秘密协议约束的技术。该报道凸显了出口管制下技术流动的灰色地带。",
+          "body_en": "DeepSeek said it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. The report highlights the grey areas of tech flows under export controls.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "地缘",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        },
+        {
+          "title_zh": "OpenAI 首席科学家：必须设立 AI 发展的“停止点”",
+          "title_en": "OpenAI chief scientist: 'We must establish a stopping point'",
+          "body_zh": "OpenAI 首席科学家雅库布·帕乔基在接受 MIT 科技评论采访时表示，他最担心的是 AI 领域进入军备竞赛，不受约束的发展可能带来危险系统。他呼吁为 AI 发展设定明确的停止点。",
+          "body_en": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review his biggest fear is an AI arms race, where unchecked development could produce dangerous systems. He called for establishing a clear stopping point.",
+          "ref": 25,
+          "source": "MIT Tech Review",
+          "tag": "AI 安全",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        },
+        {
+          "title_zh": "英伟达、OpenAI、微软等将组建 AI 智能体互操作联盟",
+          "title_en": "Nvidia, OpenAI, Microsoft to form AI agent interoperability consortium",
+          "body_zh": "据路透社报道，英伟达、OpenAI 和微软将牵头成立联盟，推动不同厂商的 AI 智能体之间实现互操作。这有望降低企业部署多智能体系统的集成门槛。",
+          "body_en": "Nvidia, OpenAI and Microsoft are set to form a consortium to make AI agents from different vendors interoperable, Reuters reported. The move could lower integration barriers for enterprises deploying multi-agent systems.",
+          "ref": 81,
+          "source": "Google AI 检索",
+          "tag": "AI 前沿",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+        },
+        {
+          "title_zh": "加州议员提议向 AI 公司派驻安全审计员",
+          "title_en": "California lawmakers seek to embed safety auditors in AI companies",
+          "body_zh": "据《华尔街日报》报道，加州议员提出法案，要求向 AI 公司内部派驻安全审计员。这是州层面加强对前沿 AI 监管的最新尝试。",
+          "body_en": "California lawmakers are pushing a bill to embed safety auditors inside AI companies, The Wall Street Journal reported. It's the latest state-level attempt to tighten oversight of frontier AI.",
+          "ref": 79,
+          "source": "Google AI 检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5"
+        },
+        {
+          "title_zh": "MiniMax 新方案将 KV Cache 成本降低 99.4%",
+          "title_en": "MiniMax cuts KV cache cost by 99.4%",
+          "body_zh": "MiniMax 发布新方案，称可将大模型推理中的 KV Cache 成本降低 99.4%。这直接关系到长上下文推理的部署成本。",
+          "body_en": "MiniMax unveiled a new approach it says cuts KV cache costs in LLM inference by 99.4%. The saving directly affects the cost of deploying long-context inference.",
+          "ref": 26,
+          "source": "量子位",
+          "tag": "AI 前沿",
+          "url": "https://www.qbitai.com/2026/12/515883.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "网络安全",
+      "title_en": "Cybersecurity",
+      "items": [
+        {
+          "title_zh": "Linux 内核 21 年老漏洞可绕过防火墙",
+          "title_en": "21-year-old Linux kernel flaw enables firewall bypass",
+          "body_zh": "安全公司 Orca 披露，Linux 内核中存在长达 21 年的漏洞，攻击者可通过构造 IPv6 数据包绕过防火墙规则。该漏洞影响范围尚待确认，但涉及大量服务器与网络设备。",
+          "body_en": "Security firm Orca disclosed a 21-year-old Linux kernel flaw that lets attackers bypass firewall rules using crafted IPv6 packets. The full scope is still being assessed, but it touches a vast number of servers and network gear.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+        },
+        {
+          "title_zh": "Linux 4.11 以来普通用户可劫持 TCP 端口",
+          "title_en": "Unprivileged users can hijack TCP ports on Linux since 4.11",
+          "body_zh": "Openwall 邮件列表披露，自 Linux 4.11 起，非特权用户可劫持 TCP 端口。该问题与前述 IPv6 漏洞叠加，令 Linux 网络栈安全再受关注。",
+          "body_en": "A post on the Openwall mailing list revealed that since Linux 4.11, unprivileged users can hijack TCP ports. Combined with the IPv6 flaw, it puts Linux's networking stack under fresh scrutiny.",
+          "ref": 2,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        },
+        {
+          "title_zh": "北约技术司令警告 AI 或更快破解加密",
+          "title_en": "NATO tech chief warns AI could break encryption sooner than feared",
+          "body_zh": "北约最高技术指挥官警告，AI 的进步可能比预期更早威胁北约通信加密。与此同时，美国 NSA 也对 AI 威胁数字安全工具表示担忧。",
+          "body_en": "NATO's top technology commander warned that AI advances could threaten the alliance's encrypted communications sooner than feared. The U.S. NSA has separately voiced concern about AI threatening digital security tools.",
+          "ref": 77,
+          "source": "Google News World",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHBPUUZCU3M4Y0RIaGV3OFkxZldmNGIzS3dHNzdaS2FPR1NIT2V5U2FxSUVzOFRjbFdGT3lNUk91T3ktYVEwaEFYRkQ4Zzk1MVZqRWRnc2VBUXY1STN0cEdQVmt3NHFSaW40OW15Wm5taFI1VkkxemY0Z2Z2SG5UcFI1Mko?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "硬件与科学",
+      "title_en": "Hardware & Science",
+      "items": [
+        {
+          "title_zh": "NASA 罗曼太空望远镜发布首批图像",
+          "title_en": "NASA's Roman Space Telescope releases first images",
+          "body_zh": "NASA 公布了南希·格雷斯·罗曼太空望远镜的首批七张图像，包括银河系中心 100 亿像素图像和船底座星云复合体的“十亿像素图像”。该望远镜于今年 8 月发射，用于研究系外行星、暗物质和暗能量。",
+          "body_en": "NASA released the first seven images from the Nancy Grace Roman Space Telescope, including a 10-gigapixel view of the Milky Way's center and a \"billion-pixel image\" of the Carina Nebula Complex. Launched in August, the telescope is designed to study exoplanets, dark matter and dark energy.",
+          "ref": 15,
+          "source": "The Verge",
+          "tag": "科学",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+        },
+        {
+          "title_zh": "联发科 Q3 手机芯片份额 28% 居首，海思翻倍至 6%",
+          "title_en": "MediaTek leads Q3 smartphone chips with 28%, HiSilicon doubles to 6%",
+          "body_zh": "CounterPoint 报告显示，2026 年第三季度全球智能手机芯片出货量同比下降 22%，联发科以 28% 份额居首，但出货量同比下滑超 30%。华为海思份额同比翻倍至 6%。",
+          "body_en": "Global smartphone chip shipments fell 22% year-on-year in Q3 2026, per CounterPoint. MediaTek led with 28% share despite a drop of over 30%, while Huawei's HiSilicon doubled its share to 6%.",
+          "ref": 34,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/038/354.htm"
+        },
+        {
+          "title_zh": "乐高开始出货 3D 打印功能性零件",
+          "title_en": "Lego begins shipping 3D-printed functional parts",
+          "body_zh": "乐高开始生产内含微型工作机构的 3D 打印积木，并公布了第三个 3D 打印元件——一个可工作的钟表齿轮箱。这标志着 3D 打印从原型走向量产玩具。",
+          "body_en": "Lego has begun producing 3D-printed bricks containing tiny working mechanisms, unveiling its third such element: a working clock gearbox. It marks a shift from prototyping to mass-produced toys.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "以色列反对派领袖艾森科特发起组阁投票，欲取代内塔尼亚胡",
+          "title_en": "Israel's Eisenkot gambles on high-stakes vote to oust Netanyahu",
+          "body_zh": "以色列反对派领袖加迪·艾森科特已与内塔尼亚胡的前联盟伙伴谈判数周，寻求扩大支持，议会须在七天内对其新政府进行信任投票。若通过，他将成为以色列下一任总理。",
+          "body_en": "Israeli opposition leader Gadi Eisenkot has been negotiating with Benjamin Netanyahu's former coalition partners for weeks to broaden support. Parliament must hold a confidence vote on his new government within seven days; if it passes, he becomes Israel's next prime minister.",
+          "ref": 36,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "英国 16 岁以下社交媒体禁令将于 5 月 26 日生效",
+          "title_en": "UK under-16 social media ban to start on 26 May",
+          "body_zh": "英国政府宣布，16 岁以下社交媒体禁令将于 5 月 26 日生效，预计约 200 项服务符合禁令标准，包括 YouTube、Facebook、Instagram、Snapchat 和 TikTok。",
+          "body_en": "The UK government said its social media ban for under-16s will take effect on 26 May. It estimates around 200 services could meet the criteria, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+          "ref": 45,
+          "source": "BBC Business",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "纽约地铁中国厨师遇袭身亡案：17 岁嫌犯被控谋杀",
+          "title_en": "New York subway killing of Chinese chef: 17-year-old charged with murder",
+          "body_zh": "纽约检察官以谋杀罪起诉一名 17 岁嫌犯，涉及中国移民厨师梁杰财在地铁站台被殴打致死案。另有报道称，涉案的 12 岁男嫌犯今年已因重罪级攻击被捕六次。",
+          "body_en": "New York prosecutors charged a 17-year-old with murder in the fatal beating of Chinese immigrant chef Liang Jie Cai on a subway platform. Reports said a 12-year-old male suspect had been arrested six times this year on felony assault charges.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "社会",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "特斯拉与 SpaceX 据报已叫停超级合并谈判。",
+    "MLB 投手 Emmanuel Clase 因与赌徒合谋故意投坏球被判有罪。",
+    "蚂蚁链开源零知识证明虚拟机 zkDTVM，称一张显卡即可实现实时证明。"
+  ],
+  "quick_en": [
+    "Tesla and SpaceX have reportedly called off talks over a mega-merger.",
+    "MLB pitcher Emmanuel Clase was convicted of conspiring with gamblers by deliberately throwing pitches outside the strike zone.",
+    "Ant Group's AntChain open-sourced its zero-knowledge proof virtual machine zkDTVM, claiming real-time proving on a single GPU."
+  ]
+}
