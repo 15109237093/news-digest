@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "subject": "AI 与科技日报 2026-12-10 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-09 00:00 → 2026-12-10 22:02 (UTC+8)",
+  "headline_zh": "《时代》年度人物授予 Anthropic CEO；英伟达自曝业务风险、黄仁勋年薪降至 1 美元；以色列议会将表决换总理",
+  "headline_en": "Time names Anthropic's Dario Amodei Person of the Year; Nvidia flags business risks and cuts Jensen Huang's pay to $1; Israel's parliament set to replace Netanyahu",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "Anthropic CEO 阿莫代伊当选《时代》2026 年度人物",
+          "title_en": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year",
+          "body_zh": "《时代》12 月 10 日公布 2026 年度人物，43 岁的 Anthropic 联合创始人兼 CEO 达里奥·阿莫代伊当选。他曾参与 OpenAI 早期筹建，2021 年与妹妹丹妮拉等人出走创立 Anthropic。《时代》称其正成为影响全球 AI 进程的关键力量。",
+          "body_en": "Time named Dario Amodei, the 43-year-old co-founder and CEO of Anthropic, its 2026 Person of the Year on December 10. Amodei was involved in OpenAI's early formation before leaving with his sister Daniela and others to found Anthropic in 2021. Time said he has become a pivotal force shaping global AI development.",
+          "ref": 32,
+          "source": "IT之家",
+          "tag": "AI",
+          "url": "https://www.ithome.com/1/040/150.htm"
+        },
+        {
+          "title_zh": "英伟达 10-Q 连发警告，黄仁勋薪酬被砍至 1 美元",
+          "title_en": "Nvidia's 10-Q is full of warnings, and Jensen Huang's pay is cut to $1",
+          "body_zh": "英伟达最新 10-Q 文件集中披露多项业务风险，涉及出口合规、中国销售和 neocloud 客户问题。BBC 同日报道，公司已将 CEO 黄仁勋薪酬降至 1 美元，并警告可能面临罚款，背景是涉华芯片走私调查。",
+          "body_en": "Nvidia's latest 10-Q is packed with warnings on export compliance, China sales and troubles with neocloud customers. The BBC also reported the company cut CEO Jensen Huang's pay to $1 and warned of potential fines amid investigations into alleged chip smuggling to China.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "芯片",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        },
+        {
+          "title_zh": "美方起诉英伟达芯片走私案，短信记录指向 Alice Huang",
+          "title_en": "US charges in Nvidia chip smuggling case point to Alice Huang",
+          "body_zh": "解封的短信记录显示 Alice Huang 在向中国走私英伟达芯片一案中涉嫌扮演的角色。这是美国首次就英伟达芯片走私提起刑事指控，报道称起诉书对黄仁勋本人的处理颇为谨慎。",
+          "body_en": "Unsealed text messages reveal the alleged role of Alice Huang in smuggling Nvidia chips to China. It marks the first US criminal charges over Nvidia chip smuggling, and the indictment reportedly treads carefully around Jensen Huang himself.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "地缘",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+        },
+        {
+          "title_zh": "Getty Images 在英国 AI 版权诉讼中败诉",
+          "title_en": "Getty Images loses UK appeal in AI copyright case",
+          "body_zh": "据路透社报道，Getty Images 就 AI 图像生成器提起的英国版权诉讼上诉失败。这一判决为 AI 训练数据与生成内容的版权边界再添一个不利先例，对图片行业影响直接。",
+          "body_en": "Getty Images lost its UK appeal in a copyright lawsuit against an AI image generator, Reuters reported. The ruling adds another unfavorable precedent on the line between AI training data and generated content, with direct implications for the stock-image industry.",
+          "ref": 83,
+          "source": "Google AI 检索",
+          "tag": "版权",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5"
+        },
+        {
+          "title_zh": "AI 2027 报告被复盘：末日预测走到哪一步了",
+          "title_en": "Checking the AI 2027 doomsday forecast against reality",
+          "body_zh": "MIT 科技评论复盘了 AI Futures Project 2025 年 4 月发布的《AI 2027》报告，该报告曾详细预测 AI 的演进路径。主笔 Daniel Kokotajlo 是前 OpenAI 研究员，文章逐项核对预测是否兑现。",
+          "body_en": "MIT Technology Review revisited \"AI 2027,\" the influential April 2025 report from the AI Futures Project that tried to map out exactly how AI would unfold. Lead author Daniel Kokotajlo, a former OpenAI researcher, saw his predictions checked one by one against what has actually happened.",
+          "ref": 25,
+          "source": "MIT Tech Review",
+          "tag": "AI",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+        },
+        {
+          "title_zh": "微软 CEO 长文：光往数据中心塞天才建不起前沿经济体",
+          "title_en": "Microsoft CEO: stuffing data centers with geniuses won't build a frontier economy",
+          "body_zh": "微软 CEO 在最新长文中提出，仅靠把顶尖人才集中到数据中心，无法构建所谓的前沿经济体。量子位称文章暗讽了 Anthropic CEO 达里奥的路线，反映大厂对 AI 投入方式的公开分歧。",
+          "body_en": "Microsoft's CEO argued in a new essay that concentrating top talent in data centers alone cannot create a frontier economy. QbitAI described the piece as a veiled jab at Anthropic CEO Dario Amodei, exposing open disagreement among big players over how to spend on AI.",
+          "ref": 30,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/12/516185.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "硬件与产品",
+      "title_en": "Hardware & Products",
+      "items": [
+        {
+          "title_zh": "小米 18 在国内发布，用上 18 Pro 同款相机",
+          "title_en": "Xiaomi 18 launches in China with the 18 Pro's cameras",
+          "body_zh": "小米 18 标准版在中国发布，与 18 Pro、18 Pro Max、18 Fold 同台。The Verge 称其纸面配置接近 Pro 机型，保留优秀后置相机，去掉了不必要的溢价。",
+          "body_en": "The standard Xiaomi 18 launched in China alongside the 18 Pro, 18 Pro Max and 18 Fold. The Verge says it looks like the pick of the lineup on paper, keeping the excellent rear cameras while dropping unnecessary extra cost.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price"
+        },
+        {
+          "title_zh": "英伟达 Reflex 2 正式发布，首发仅《The Finals》支持",
+          "title_en": "Nvidia finally ships Reflex 2, starting with The Finals",
+          "body_zh": "英伟达在首次公布近两年后正式推出降低延迟的 Reflex 2，面向所有 GeForce RTX 显卡。首发仅《The Finals》一款游戏支持，英伟达未说明其余游戏何时跟进。",
+          "body_en": "Nearly two years after announcing it, Nvidia released Reflex 2, its latency-reduction tech, for all GeForce RTX GPUs. Only The Finals supports it at launch, and Nvidia isn't saying when other titles will follow.",
+          "ref": 16,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals"
+        },
+        {
+          "title_zh": "微软重做 Windows 11 搜索，弃用 WebView2",
+          "title_en": "Microsoft rebuilds Windows 11 search, ditching WebView2",
+          "body_zh": "微软终于回应多年抱怨，Windows 11 任务栏搜索不再使用 WebView2 外壳，并移除预览窗格。Ars Technica 称这是对搜索体验积怨的一次正面处理。",
+          "body_en": "Microsoft finally addressed years of complaints: Windows 11's taskbar search drops its WebView2 shell and preview pane. Ars Technica calls it a direct response to long-standing frustration with the search experience.",
+          "ref": 19,
+          "source": "Ars Technica",
+          "tag": "软件",
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "以色列议会将表决新政府，艾森科特料接替内塔尼亚胡",
+          "title_en": "Israel's parliament set to vote in new government, Eisenkot to replace Netanyahu",
+          "body_zh": "以色列议会预计周四进行信任投票，中间派人士加迪·艾森科特只需简单多数即可上台，取代该国任职最久的总理内塔尼亚胡。路透社称内塔尼亚胡已处于下台边缘。",
+          "body_en": "Israel's parliament is expected to hold a confidence vote on Thursday, with centrist Gadi Eisenkot needing only a simple majority to replace Benjamin Netanyahu, the country's longest-serving prime minister. Reuters described Netanyahu as being on the brink.",
+          "ref": 37,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "普京年度记者会：扩克里米亚走廊、强化加里宁格勒",
+          "title_en": "Putin's marathon presser: expand Crimea corridor, fortify Kaliningrad",
+          "body_zh": "普京在年度电视记者会上称将扩大通往克里米亚的陆上走廊，并加强加里宁格勒飞地的防御部署。他还借机展示核力量，并宣称俄军在乌克兰取得进展。",
+          "body_en": "At his annual televised news conference, Vladimir Putin vowed to expand the land corridor to Crimea and beef up defenses in the Kaliningrad exclave. He also touted Russia's nuclear arsenal and claimed advances in Ukraine.",
+          "ref": 81,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3JMRGMwVE5HN1paWmM2c01tUEpmRUpwZVBPaXFKMkhuTnFVLTF2YTJ4WFZwNWw4SjljdXpRd3NSTDZ0a1VYWk43WnN5ek13NU9DRGlDaXNmMFVHR2NGbGhpdkczUUNTTU1pU20waTlXOHFhRkVwYW0wTGRSX2l0WWhja2c?oc=5"
+        },
+        {
+          "title_zh": "新加坡樟宜机场遭黑客攻击，170 万旅客数据泄露",
+          "title_en": "Singapore Changi airport hack exposes data of 1.7 million passengers",
+          "body_zh": "樟宜机场发生数据泄露，170 万名旅客信息被窃。机场已提醒旅客警惕诈骗电话和邮件，这是近期又一起针对大型交通枢纽的重大网络安全事件。",
+          "body_en": "A hack at Singapore's Changi airport stole the data of 1.7 million passengers. The airport is warning travelers to watch for scam calls and emails, in the latest major cyber incident hitting a large transport hub.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "安全",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "玛莎拉蒂与鸿蒙智行、江淮汽车、引望达成合作，中国大陆纯电及增程车型计划采用尊界品牌。",
+    "NASA 火星奥德赛号在运行 25 年后燃料耗尽，任务结束。",
+    "世界最大直径高铁盾构机「领航号」贯通崇太长江隧道，未来时速 350 公里高铁过江不减速。"
+  ],
+  "quick_en": [
+    "Maserati struck a deal with HarmonyOS Intelligent Mobility, JAC and Yinwang; its China-market EVs and range-extenders will use the Maextro brand.",
+    "NASA's Mars Odyssey orbiter ran out of fuel after 25 years, ending its mission.",
+    "The world's largest-diameter high-speed rail boring machine broke through the Chongtai Yangtze River tunnel, paving the way for 350 km/h trains to cross without slowing."
+  ]
+}
