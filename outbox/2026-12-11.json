@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-11",
+  "subject": "AI 与科技日报 2026-12-11 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-10 00:00 → 2026-12-11 22:38 (UTC+8)",
+  "headline_zh": "中国托卡马克破世界纪录；美边境系统泄露政要护照；以总理换人",
+  "headline_en": "China's tokamak sets fusion record, border-system hack exposes world leaders' passports, and Israel gets a new PM",
+  "sections": [
+    {
+      "title_zh": "AI 与科技",
+      "title_en": "AI & Tech",
+      "items": [
+        {
+          "title_zh": "中国「洪荒70」实现近5.5小时等离子体运行，破日本23年纪录",
+          "title_en": "China's Honghuang-70 runs plasma for nearly 5.5 hours, breaking Japan's 23-year record",
+          "body_zh": "能量奇点自主研发的全高温超导托卡马克「洪荒70」12月11日实现连续19835秒稳态长脉冲等离子体运行，约合5小时30分钟，打破日本TRIAM-1M装置2003年创下的18974秒纪录。等离子体电流从14.6千安提升到18.7千安，能量总吞吐量从0.844吉焦增至1.422吉焦。",
+          "body_en": "Energy Singularity's all-high-temperature superconducting tokamak Honghuang-70 sustained a steady-state plasma pulse for 19,835 seconds — about 5.5 hours — on Dec 11, breaking the 18,974-second record set by Japan's TRIAM-1M in 2003. Plasma current rose from 14.6 kA to 18.7 kA and total energy throughput from 0.844 GJ to 1.422 GJ.",
+          "ref": 32,
+          "source": "IT之家",
+          "tag": "能源",
+          "url": "https://www.ithome.com/1/040/764.htm"
+        },
+        {
+          "title_zh": "全球护照与边境系统曝出漏洞，政要名人数据被泄露",
+          "title_en": "Border and passport systems exposed, leaking data of world leaders and celebrities",
+          "body_zh": "安全研究人员发现全球护照、签证和移民系统存在漏洞，数百万旅客的敏感数据被暴露，包括政府官员、企业高管和名人。据报道，哈里王子与梅根、OpenAI的Sam Altman等人的护照信息被发到网上，尚待官方确认。",
+          "body_en": "Security researchers found flaws in global passport, visa and immigration systems that exposed sensitive data of millions of travelers, including government officials, executives and celebrities. Passport details of Prince Harry, Meghan and OpenAI's Sam Altman were reportedly posted online; official confirmation is pending.",
+          "ref": 19,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        },
+        {
+          "title_zh": "黄仁勋年薪降至1美元，奖金停发，新股票激励取消",
+          "title_en": "Jensen Huang's salary cut to $1, bonus suspended, new stock awards gone",
+          "body_zh": "据量子位报道，英伟达CEO黄仁勋的年薪被降至1美元，奖金停发，新的股票激励也被取消。这一安排与英伟达近期股价回吐、以及黄仁勋就AI芯片走私问题向美国议员作证后的压力有关。",
+          "body_en": "Nvidia CEO Jensen Huang's salary has been cut to $1, his bonus suspended and new stock awards canceled, according to QbitAI. The move comes as Nvidia's stock gives back recent gains and after Huang testified to US lawmakers about AI chip smuggling.",
+          "ref": 28,
+          "source": "量子位",
+          "tag": "公司",
+          "url": "https://www.qbitai.com/2026/12/516403.html"
+        },
+        {
+          "title_zh": "美议员对黄仁勋证词不满，芯片走私担忧升温",
+          "title_en": "US lawmakers angered by Huang testimony as chip-smuggling fears grow",
+          "body_zh": "黄仁勋向美国议员作证后，议员们对其表态感到不满，尽管他承诺整顿英伟达的芯片销售。此前他承认公司的AI芯片被走私进入中国，引发国家安全担忧。",
+          "body_en": "US lawmakers were angered by Jensen Huang's testimony despite his vow to overhaul Nvidia's chip sales. He had earlier admitted the firm's AI chips were smuggled into China, fueling national-security concerns.",
+          "ref": 59,
+          "source": "BBC Business",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "沃伦将任参议院银行委员会主席，放话追究AI高管刑责",
+          "title_en": "Warren to chair Senate Banking Committee, threatens criminal liability for AI executives",
+          "body_zh": "美国参议员伊丽莎白·沃伦准备利用即将到任的参议院银行委员会主席权力约束AI行业，称「公司和高管不应能逃避其AI模型造成损害的民事和刑事责任」，甚至以监禁相威胁。",
+          "body_en": "Sen. Elizabeth Warren is ready to use her incoming chair of the Senate Banking Committee to rein in AI, saying companies and executives 'shouldn't be able to escape civil and criminal accountability for harms their AI models cause' — even threatening prison.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "政策",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        },
+        {
+          "title_zh": "闲鱼规范AI商品：禁售境外大模型账号与API中转",
+          "title_en": "Xianyu bans overseas LLM accounts and API resale in AI goods crackdown",
+          "body_zh": "闲鱼12月11日发布公告，禁止发布或交易境外大模型账号买卖、出租、共享，以及会员订阅代购、代充值等服务，涉及ChatGPT、Claude、Gemini、Sora等。平台还禁止以谐音、暗语等方式规避审核。",
+          "body_en": "Xianyu announced rules on Dec 11 banning the sale, rental or sharing of overseas LLM accounts and proxy top-up services, naming ChatGPT, Claude, Gemini and Sora. It also bars users from evading review via homophones or code words.",
+          "ref": 35,
+          "source": "IT之家",
+          "tag": "监管",
+          "url": "https://www.ithome.com/1/040/761.htm"
+        },
+        {
+          "title_zh": "我国牵头制定全球首个法定数字货币ISO标准发布",
+          "title_en": "China-led global central bank digital currency ISO standard published",
+          "body_zh": "中国人民银行称，由我国牵头制定的全球首个法定数字货币ISO国际标准《数字货币硬件钱包安全参考模型》（ISO 13133:2026）已获批准发布。来自美、英、德、日等20多个国家的专家参与制定，编制历时5年多。",
+          "body_en": "The PBOC said ISO 13133:2026, the first global ISO standard for central bank digital currency hardware wallets, has been approved. Experts from more than 20 countries including the US, UK, Germany and Japan took part; drafting took over five years.",
+          "ref": 33,
+          "source": "IT之家",
+          "tag": "标准",
+          "url": "https://www.ithome.com/1/040/763.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "基辅市中心汽车炸弹致4死，含乌军高级将领",
+          "title_en": "Car bomb in central Kyiv kills four, including a senior Ukrainian general",
+          "body_zh": "基辅市中心12月11日发生汽车炸弹爆炸，造成4人死亡，其中包括乌克兰准将Serhiy Sirchenko，他是12年来遇害的最高级别乌军人物。报道称这是乌克兰首都出现的新袭击类型。",
+          "body_en": "A car bomb exploded in central Kyiv on Dec 11, killing four people including Brig Gen Serhiy Sirchenko, the highest-ranking Ukrainian military figure killed in 12 years. Reports describe it as a new type of attack in the capital.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "以色列新总理艾森科特上任，内塔尼亚胡号召抗议",
+          "title_en": "Eisenkot takes office as Israel's new PM; Netanyahu calls for protests",
+          "body_zh": "以色列新政府12月11日就职，Gadi Eisenkot取代本雅明·内塔尼亚胡出任总理，美国总统特朗普已致电祝贺并邀请其访问白宫。内塔尼亚胡则号召支持者上街抗议。",
+          "body_en": "Israel's new government took office on Dec 11, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister. US President Trump congratulated him and invited him to the White House, while Netanyahu called for protests.",
+          "ref": 46,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "英国10月经济零增长，但整体增长仍稳健",
+          "title_en": "UK economy flatlines in October but overall growth stays robust",
+          "body_zh": "英国经济10月未能增长，弱于分析师预期。不过报道称整体增长仍然稳健。",
+          "body_en": "The UK economy failed to grow in October, weaker than analysts expected, though overall growth remains robust, according to the BBC.",
+          "ref": 56,
+          "source": "BBC Business",
+          "tag": "宏观",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "中国成功发射高分七号02星，搭载太空「3D相机」。",
+    "Anthropic CEO Dario Amodei被指推动TRACE Act打压开源大模型。",
+    "GitLab被曝在AI代理中植入隐藏指令，指向其控制的文件。"
+  ],
+  "quick_en": [
+    "China launched the Gaofen-7 02 satellite, carrying a space-based '3D camera'.",
+    "Anthropic CEO Dario Amodei is accused of pushing the TRACE Act to crush open LLMs.",
+    "GitLab reportedly shipped hidden instructions in AI agents pointing to a file it controls."
+  ]
+}
