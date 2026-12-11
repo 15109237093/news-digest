@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-12",
+  "subject": "AI 与科技日报 2026-12-12 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-11 00:00 → 2026-12-12 00:25 (UTC+8)",
+  "headline_zh": "英伟达芯片走私听证激怒国会；基辅汽车炸弹炸死乌军高官；HashiCorp 泄露44小时未更新",
+  "headline_en": "Nvidia smuggling testimony inflames Congress, a car bomb kills a top Ukrainian general in Kyiv, and HashiCorp stays silent 44 hours after its breach",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "黄仁勋国会作证激怒议员，英伟达承诺整顿芯片销售",
+          "title_en": "Huang's testimony angers lawmakers as Nvidia vows to overhaul chip sales",
+          "body_zh": "黄仁勋就英伟达 AI 芯片被走私进中国一事向美国议员作证，承诺整顿销售渠道，但态度没能平息怒火。众议员 Pat Fallon 对记者说：“我不知道这是犯罪行为还是极其严重的疏忽，总之没一件好事。”此前黄仁勋已承认公司芯片流入中国，国安担忧随之升温。",
+          "body_en": "Jensen Huang told US lawmakers he would overhaul how Nvidia sells its AI chips after admitting they were smuggled into China, but the testimony did little to calm them. \"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "监管",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+        },
+        {
+          "title_zh": "英伟达股价把“黄仁勋行情”全吐了回去",
+          "title_en": "Nvidia gives back its entire Huang bump",
+          "body_zh": "11 月 23 日黄仁勋受到英雄式欢迎，不到三周，英伟达股价已基本回吐那波涨幅。市场情绪与华盛顿的质询同步转冷。",
+          "body_en": "Huang got a hero's welcome on Nov. 23. Less than three weeks later, Nvidia has surrendered virtually all of the gains that followed, with market sentiment cooling just as Washington turns up the heat.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+        },
+        {
+          "title_zh": "AI 债务狂潮开始搅动信贷市场",
+          "title_en": "The AI debt binge is starting to rattle credit markets",
+          "body_zh": "据路透社报道，为 AI 基础设施大举举债的浪潮已开始让信贷市场感到不安。这是 AI 资本开支热潮第一次在债市留下明显痕迹。",
+          "body_en": "Reuters reports that the borrowing spree funding AI infrastructure is beginning to unsettle credit markets — the first clear sign the AI capex boom is leaving a mark on debt pricing.",
+          "ref": 85,
+          "source": "Google AI 检索",
+          "tag": "市场",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5"
+        },
+        {
+          "title_zh": "美国 AI“软国有化”卡在安全审查上",
+          "title_en": "AI 'soft nationalization' hits a security-clearance snag",
+          "body_zh": "美国官员在探讨对前沿 AI 的“软国有化”，但外籍身份、吸毒史和非传统生活方式让不少顶尖研究员的涉密审查过不了关。Axios 称这已成推进该方案的实际障碍。",
+          "body_en": "US officials are exploring a \"soft nationalization\" of frontier AI, but foreign citizenship, drug use and unconventional lifestyles are complicating security clearances for the researchers involved, Axios reports.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        },
+        {
+          "title_zh": "Anthropic CEO 被指借 TRACE 法案打压开源模型",
+          "title_en": "Amodei accused of using the TRACE Act to target open LLMs",
+          "body_zh": "一篇 Substack 文章指控 Anthropic CEO Dario Amodei 推动 TRACE 法案，意在打压开源大模型。相关指控尚待独立核实，但在开发者社区已引发争论。",
+          "body_en": "A Substack post accuses Anthropic CEO Dario Amodei of pushing the TRACE Act to hobble open LLMs. The claim is unverified but is already stirring debate in developer circles.",
+          "ref": 2,
+          "source": "Hacker News",
+          "tag": "政策",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+        },
+        {
+          "title_zh": "AI 正渗入试管婴儿，效果没人说得清",
+          "title_en": "AI is infiltrating IVF, and nobody knows if it helps",
+          "body_zh": "MIT 科技评论指出，AI 已被用于转录问诊、分诊和影像分析，如今又被寄望于提高试管婴儿成功率。但文章强调，这些应用是否真能帮人怀上孩子，目前缺乏证据。",
+          "body_en": "MIT Technology Review notes AI is already transcribing appointments, triaging patients and reading scans, and is now being sold as a way to improve IVF outcomes. Whether it actually helps anyone have a baby remains unproven.",
+          "ref": 25,
+          "source": "MIT Tech Review",
+          "tag": "医疗",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+        },
+        {
+          "title_zh": "盖茨：AI 普及后网络攻击会“每周都发生”",
+          "title_en": "Gates: cyberattacks will be 'happening every week' as AI spreads",
+          "body_zh": "比尔·盖茨警告，随着 AI 工具扩散，大规模网络攻击的频率会显著上升。CNBC 报道了这一判断，但未给出具体时间表。",
+          "body_en": "Bill Gates warned that as AI tools spread, major cyberattacks will become a near-weekly occurrence, CNBC reported. He offered no specific timeline.",
+          "ref": 87,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TklQYXBMdlZIVUUtMEs3T3hKSjJrVkxFVWo2QUlramtDWU52UmctVDlVQWx6dkF3R3FTMWlyQUhhb1Fwcy1IQ0VqY3pPN2ZPdVFJQVpQX24xWGNTZnJCdmFPSk96VVFVOV81NU9BMWJQZk15UlZF0gF8QVVfeXFMT3lkaVUweHFONVM4SlZoS3NZVVBmLWpPUmo4aHI0VWNxT3Q2dnl5MkhXUGdUdGZISFUwMHFYZmVaUDJGaWhxY016Zno0cDlCWE1lR1dGeDZ5dzlkVkJta0hVRWNRSmJCLUkzTGNRRGRzNmFtSW8wRHFBQ3dyNA?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "安全与基础设施",
+      "title_en": "Security & Infrastructure",
+      "items": [
+        {
+          "title_zh": "HashiCorp 泄露 44 小时未再通报",
+          "title_en": "HashiCorp silent 44 hours after breach disclosure",
+          "body_zh": "开发者 Gergely Orosz 指出，HashiCorp 自披露入侵事件后已 44 小时没有更新进展。对一家基础设施软件厂商来说，这种沉默本身就在消耗客户信任。",
+          "body_en": "HashiCorp has gone 44 hours without an update on its breach, developer Gergely Orosz noted. For an infrastructure software vendor, the silence is itself a trust problem.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+        },
+        {
+          "title_zh": "Windows 高危漏洞遭大规模利用，数千机构中招",
+          "title_en": "Critical Windows flaw under mass exploitation, thousands hit",
+          "body_zh": "Ars Technica 报道，一个被称作 NemesIIS 的高危 Windows 漏洞正被多方黑客同时利用，数千家组织已受影响。很多受害者可能至今不知道自己已被攻破。",
+          "body_en": "A critical Windows vulnerability, exploited under the name NemesIIS, is being used by multiple adversary groups at once, with thousands of organizations already hit. Many victims may not know it yet, Ars Technica reports.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
+          "title_zh": "边境系统漏洞泄露多国领导人护照数据",
+          "title_en": "Border-system flaws exposed world leaders' passport data",
+          "body_zh": "研究人员发现全球护照、签证和出入境系统中的缺陷，数百万旅客的敏感数据被暴露，其中包括政府官员、企业高管和名人。相关漏洞据报已被修复。",
+          "body_en": "Flaws in global passport, visa and immigration systems exposed sensitive data on millions of travelers, including government officials, executives and celebrities. The vulnerabilities were reportedly fixed.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        },
+        {
+          "title_zh": "SpaceX 系热泵初创公司融资 3.2 亿美元转做数据中心散热",
+          "title_en": "SpaceX-inspired heat pump startup raises $320M for data-center cooling",
+          "body_zh": "Karman Industries 在转向数据中心冷却业务后完成 3.2 亿美元 B 轮融资。AI 算力扩张带来的散热需求，正把热泵这类老技术推成热门赛道。",
+          "body_en": "Karman Industries raised a $320 million Series B after pivoting to data-center cooling. AI compute demand is turning heat pumps into a hot category.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "硬件",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "基辅市中心汽车炸弹炸死乌军高级将领",
+          "title_en": "Car bomb in central Kyiv kills senior Ukrainian general",
+          "body_zh": "12 月 11 日，基辅市中心发生汽车爆炸，Serhiy Sirchenko 准将等三名乌军高级人物死亡，共四人遇难。据《纽约时报》报道，这是乌克兰首都首次出现此类袭击；乌方将矛头指向俄罗斯。同日有报道称俄军袭击乌克兰一辆巴士致 20 人死亡。",
+          "body_en": "A car bomb in central Kyiv killed three senior Ukrainian military figures, including Brig. Gen. Serhiy Sirchenko, among four dead. The New York Times called it a new type of attack in the capital; Ukraine blamed Russia. A Russian strike on a bus reportedly killed 20 the same day.",
+          "ref": 39,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "以色列新总理艾森科特上任，特朗普发出白宫邀请",
+          "title_en": "Israel's new PM Eisenkot takes office as Trump invites him to Washington",
+          "body_zh": "Gadi Eisenkot 就任以色列总理，内塔尼亚胡下台并誓言继续抗争。特朗普已致电祝贺并邀请其访问白宫，美国大使称此行可能在数周内成行。",
+          "body_en": "Gadi Eisenkot became Israel's prime minister after Benjamin Netanyahu was ousted, with Netanyahu vowing to fight on. Trump congratulated him and invited him to the White House, with the US ambassador saying a visit could come within weeks.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "日本敲定 4100 亿美元防务计划",
+          "title_en": "Japan sets $410 billion defense plan",
+          "body_zh": "据路透社报道，日本公布总额 4100 亿美元的防务计划，正值美国持续施压盟友增加军费。彭博社称，高市早苗的预算方案可能给日美关系带来摩擦。",
+          "body_en": "Japan unveiled a $410 billion defense plan as Washington presses allies to spend more, Reuters reported. Bloomberg noted that Sanae Takaichi's budget could create friction with the US.",
+          "ref": 82,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "英国 10 月经济零增长，弱于分析师预期，但官方称整体增长仍稳健。",
+    "受美伊战争有望缓和影响，基准油价跌至 8 月以来最低。",
+    "Netflix 之外：日本动物园网红猕猴 Punch 因疑似寄生虫感染死亡，年仅一岁。"
+  ],
+  "quick_en": [
+    "The UK economy flatlined in October, weaker than analysts expected, though officials say overall growth remains solid.",
+    "Benchmark oil prices fell to their lowest since August on hopes of easing US-Iran hostilities.",
+    "Punch, the internet-famous baby macaque at a Japanese zoo, died aged one from a suspected parasitic infection."
+  ]
+}
