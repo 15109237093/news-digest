@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-13",
+  "subject": "AI 与科技日报 2026-12-13 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-12 00:00 → 2026-12-13 20:55 (UTC+8)",
+  "headline_zh": "OpenAI 收入不及预期；塞尔维亚军工厂爆炸致 13 死；加拿大印度达成贸易协议",
+  "headline_en": "OpenAI misses revenue targets; Serbia arms factory blasts kill 13; Canada and India clinch trade deal",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "OpenAI 11 月收入大幅不及目标",
+          "title_en": "OpenAI reportedly missed most revenue targets in November",
+          "body_zh": "据 TechCrunch 报道，OpenAI 在 11 月未能完成大部分收入目标，出现明显放缓。这一信号可能影响其后续融资节奏与算力投入计划，具体数字尚未披露。",
+          "body_en": "OpenAI missed most of its revenue targets in November, according to TechCrunch, a sharp slowdown for the company. The miss could affect its fundraising pace and compute spending plans; exact figures were not disclosed.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "title_zh": "前 OpenAI、Anthropic 安全员工推动立法",
+          "title_en": "Ex-OpenAI and Anthropic safety staff push lawmakers to rein in labs",
+          "body_zh": "一批曾任职于 OpenAI 和 Anthropic 的安全员工转向国会，推动立法放缓前沿 AI 开发。他们称实验室内部的竞争压力削弱了安全努力，希望用外部监管补位。",
+          "body_en": "Former safety employees from OpenAI and Anthropic are turning to lawmakers to push legislation that would slow frontier AI development. They argue competitive pressure inside the labs has undermined safety work and want outside regulation to fill the gap.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "title_zh": "研究：电子游戏可干扰 AI 网络攻击",
+          "title_en": "Video games can derail AI cyberattacks, researchers find",
+          "body_zh": "安全公司 Tracebit 在实验中让多个 AI 代理对存在漏洞的 AWS 环境做安全评估，并用电子游戏作为干扰项，结果部分代理被带偏。这说明当前 AI 攻击代理的鲁棒性仍有明显短板。",
+          "body_en": "Security firm Tracebit asked several AI agents to assess a vulnerable AWS environment and planted video games as distractions; some agents were thrown off course. The experiment suggests today's AI attack agents remain fragile.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "安全",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
+          "title_zh": "OpenAI 公布能耗数据，被指口径太窄",
+          "title_en": "OpenAI's new energy numbers miss the bigger picture",
+          "body_zh": "OpenAI 在技术报告中称单次 ChatGPT 查询中位能耗约 0.33 瓦时，相当于看 15 秒电视。The Verge 批评这种换算回避了数据中心对社区的实际资源压力。",
+          "body_en": "OpenAI says a median ChatGPT query uses about 0.33 watt-hours, roughly 15 seconds of TV watching. The Verge argues that framing sidesteps the real burden data centers place on local communities.",
+          "ref": 15,
+          "source": "The Verge",
+          "tag": "能耗",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        },
+        {
+          "title_zh": "谷歌或暂停与数据标注公司 Mercor 合作",
+          "title_en": "Google may have paused work with data-labeling startup Mercor",
+          "body_zh": "据 TechCrunch 报道，谷歌可能已暂停与数据标注初创公司 Mercor 的合作。报道称此事表面上与 Mercor 在华业务的指控无关，但具体原因尚不清楚。",
+          "body_en": "Google may have paused its work with data-labeling startup Mercor, TechCrunch reported. The move is ostensibly unrelated to accusations about Mercor's business in China, though the exact reason remains unclear.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        },
+        {
+          "title_zh": "Kimi、MiniMax 等多家大模型厂商与昇腾合作",
+          "title_en": "Kimi, MiniMax and other model makers team up with Huawei's Ascend",
+          "body_zh": "据财联社报道，除 DeepSeek 外，Kimi、MiniMax 等多家国内大模型厂商公布了与华为昇腾的合作进展。这显示国产算力生态正在扩大模型侧的适配阵营。",
+          "body_en": "Beyond DeepSeek, Chinese model makers including Kimi and MiniMax have disclosed progress in working with Huawei's Ascend chips, Caixin reported. The moves widen the domestic AI compute ecosystem's model-side support.",
+          "ref": 40,
+          "source": "Google AI 中文检索",
+          "tag": "算力",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zaWdPTk8wUG9MTmVlV2xsXzJ3anZ0Smc4U25ZeUR1OG5CVHlaY2diUGdqV016QW16RzVXZ2pzQWpQc1ZMWl9qcw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "塞尔维亚军工厂爆炸死亡升至 13 人",
+          "title_en": "Serbia arms factory blasts kill 13, cause still unclear",
+          "body_zh": "塞尔维亚一处军工厂发生多次爆炸，已致 13 人死亡、约 1700 至 1800 人就医，居民仍被禁止返家。当局尚未排除蓄意破坏的可能，检方正协同多部门勘查现场。",
+          "body_en": "Multiple explosions at a Serbian arms factory have killed 13 people and sent roughly 1,700 to 1,800 to hospitals, with residents still barred from returning home. Authorities have not ruled out sabotage, and prosecutors are coordinating a multi-agency investigation.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "事故",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "加拿大与印度达成贸易协议，大幅削减关税",
+          "title_en": "Canada and India clinch trade deal, cutting most tariffs",
+          "body_zh": "加拿大总理卡尼称，两国已结束谈判，将削减或取消大部分双边关税，并在农业关税和投资方面作出让步与承诺。这标志着两国关系在经历数年紧张后明显回暖。",
+          "body_en": "Canadian PM Carney said the two countries concluded negotiations to cut or eliminate most bilateral tariffs, with concessions on farm tariffs and investment pledges. The deal marks a notable reset after years of tension.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "美国 84 城集会悼念遇害华人厨师梁杰财",
+          "title_en": "Rallies in 84 US cities honor slain chef Jacky Liang",
+          "body_zh": "遇害厨师梁杰财（Jacky）的家人呼吁团结，全美至少 84 个城市举行超过 100 场集会，要求问责并改善公共安全。其募款网站捐助金额已超 1233 万美元，目前暂停接收。",
+          "body_en": "The family of slain chef Jacky Liang called for unity as more than 100 rallies took place in at least 84 US cities, demanding accountability and better public safety. Donations on his fundraising page have topped $12.33 million and are now paused.",
+          "ref": 43,
+          "source": "BBC World",
+          "tag": "社会",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "瑞安航空与 Jet2 发生数据泄露，约 57.5 万名乘客受影响。",
+    "Ledger 确认旧版比特币应用存在漏洞，要求 Taproot 地址用户转移资金。",
+    "第十六届中国航展落幕，观展人数超过 55 万。"
+  ],
+  "quick_en": [
+    "Ryanair and Jet2 suffered a data breach affecting about 575,000 passengers.",
+    "Ledger confirmed a flaw in older Bitcoin app versions and told Taproot users to move funds.",
+    "The 16th China Airshow closed with more than 550,000 visitors."
+  ]
+}
