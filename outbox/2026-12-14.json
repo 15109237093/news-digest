@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-14",
+  "subject": "AI 与科技日报 2026-12-14 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-13 00:00 → 2026-12-14 21:34 (UTC+8)",
+  "headline_zh": "甘肃会宁5.8级地震致61人遇难；DeepSeek发布v4.1-Flash；习近平抵美出席G20",
+  "headline_en": "Gansu quake kills 61; DeepSeek ships v4.1-Flash; Xi arrives in US for G20",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "DeepSeek 发布 v4.1-Flash-1214",
+          "title_en": "DeepSeek releases v4.1-Flash-1214",
+          "body_zh": "DeepSeek 在官方文档更新页上线了 v4.1-Flash-1214 版本，型号名中的 1214 对应今天的日期。官方页面没有附带说明，具体能力变化尚待确认。",
+          "body_en": "DeepSeek has posted v4.1-Flash-1214 on its official API docs update page, with the date-coded name matching today. No release notes accompany the listing, so what actually changed remains unconfirmed.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "模型",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        },
+        {
+          "title_zh": "OpenAI 称内部模型证明 π 与 e 代数独立",
+          "title_en": "OpenAI says its model proved π and e are algebraically independent",
+          "body_zh": "量子位报道，OpenAI 的内部模型用 21 页篇幅给出了 π 与 e 代数独立的证明。这一命题在数学界悬置已久，但结论尚待同行评审确认。",
+          "body_en": "QbitAI reports that an OpenAI internal model produced a 21-page proof that π and e are algebraically independent. The claim addresses a long-standing open problem but has yet to be peer-reviewed.",
+          "ref": 24,
+          "source": "量子位",
+          "tag": "研究",
+          "url": "https://www.qbitai.com/2026/12/516837.html"
+        },
+        {
+          "title_zh": "Anthropic CEO：AI 灭绝人类风险远低于 10%",
+          "title_en": "Anthropic CEO: risk of AI wiping out humanity is 'much lower' than 10%",
+          "body_zh": "Anthropic 首席执行官 Dario Amodei 在 CBS《60 分钟》访谈中表示，AI 导致人类灭绝的风险“远低于 10%”。他同时承认“我们不知道”模型究竟如何运作，形容这更像种植物而非造桥。",
+          "body_en": "Anthropic CEO Dario Amodei told CBS's 60 Minutes that the risk of AI wiping out humanity is 'much lower' than 10%. He also conceded 'we don't know how' the models work, likening the process to growing a plant rather than designing a bridge.",
+          "ref": 84,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
+        },
+        {
+          "title_zh": "Claude 用户最想要的竟是 AI 安全",
+          "title_en": "Claude users' top request is AI safety",
+          "body_zh": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户发放问卷，询问 AI 如何影响他们的生活、希望公司做什么。结果显示，用户最集中的诉求是 AI 安全。",
+          "body_en": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. AI safety emerged as the single biggest request.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "title_zh": "药企每小时 500 美元雇医生造 AI 克隆",
+          "title_en": "Drug companies pay doctors $500 an hour to clone themselves with AI",
+          "body_zh": "制药公司每年向医生支付数十亿美元做市场调研，一批初创公司正押注更便宜的做法：付费采访医生的 AI 克隆体，而非真人。医生参与克隆的时薪可达 500 美元。",
+          "body_en": "Pharma firms spend billions of dollars a year paying doctors for market research, and a wave of startups is betting on a cheaper, faster substitute: interviewing AI clones of those doctors instead of the real thing. Doctors are paid up to $500 an hour to create the clones.",
+          "ref": 20,
+          "source": "MIT Tech Review",
+          "tag": "应用",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        },
+        {
+          "title_zh": "AI 黑客潮冲击美国航天、能源与专利机构",
+          "title_en": "AI-driven hacking wave hits US space, energy and patent agencies",
+          "body_zh": "路透社独家报道，数据显示美国航天、能源和专利机构正遭遇新一轮由 AI 驱动的网络攻击。报道未披露具体受影响范围。",
+          "body_en": "Reuters reports exclusively that US space, energy and patent agencies are being hit by a new wave of AI-driven hacking, citing data. The extent of the impact was not disclosed.",
+          "ref": 87,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "产业与硬件",
+      "title_en": "Industry & Hardware",
+      "items": [
+        {
+          "title_zh": "苹果 CEO 特努斯否认 AI 被动，称每天多次用 Siri",
+          "title_en": "Apple CEO Ternus denies AI passivity, says he uses Siri many times a day",
+          "body_zh": "苹果首席执行官约翰·特努斯在柏林接受 OMR 播客访谈时称，自己每天多次用 Siri AI 查找手机内容，并否认苹果在 AI 领域扮演被动角色。他表示苹果不想为技术而技术。",
+          "body_en": "Apple CEO John Ternus told the OMR podcast in Berlin that he uses Siri AI many times a day to find things on his phone, and rejected the charge that Apple is passive on AI. He said the company does not want technology for its own sake.",
+          "ref": 27,
+          "source": "IT之家",
+          "tag": "公司",
+          "url": "https://www.ithome.com/1/041/773.htm"
+        },
+        {
+          "title_zh": "Google Antigravity CLI 被指 3.5 小时写入 287GB",
+          "title_en": "Google Antigravity CLI reportedly wrote 287GB in 3.5 hours",
+          "body_zh": "GitHub 上的一则 issue 称，Google Antigravity CLI 在约 3.5 小时内写入了 287GB 数据，而对应的后台任务日志只有 25MB。该问题尚待 Google 回应。",
+          "body_en": "A GitHub issue claims Google's Antigravity CLI wrote 287GB in roughly 3.5 hours for a background task log of just 25MB. Google has not responded to the report.",
+          "ref": 3,
+          "source": "Hacker News",
+          "tag": "软件",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+        },
+        {
+          "title_zh": "瑞芯微创始人励民向浙大捐赠约 1.8 亿元股票",
+          "title_en": "Rockchip founder Li Min donates ~180M yuan in shares to Zhejiang University",
+          "body_zh": "瑞芯微公告称，股东励民拟向浙江大学教育基金会无偿捐赠 85 万至 90 万股，按 12 月 14 日收盘价 213.37 元计算市值约 1.8 亿至 1.9 亿元。捐赠后其持股比例降至约 37%。",
+          "body_en": "Rockchip disclosed that shareholder Li Min will donate 850,000 to 900,000 shares to Zhejiang University's education foundation, worth roughly 180–190 million yuan at the December 14 close of 213.37 yuan. His stake will fall to about 37%.",
+          "ref": 29,
+          "source": "IT之家",
+          "tag": "公司",
+          "url": "https://www.ithome.com/1/041/771.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "甘肃会宁 5.8 级地震致 61 人遇难",
+          "title_en": "Magnitude 5.8 quake in Gansu kills 61",
+          "body_zh": "甘肃会宁发生 5.8 级地震，已致 61 人遇难，救援人员在严寒中搜寻幸存者。据报 6000 多间房屋受损，多为 20 世纪修建的土坯房，被困者以老人居多；专家提示灾区需紧盯黄土崩塌滑坡风险。",
+          "body_en": "A magnitude 5.8 earthquake in Huining, Gansu, has killed 61 people as rescuers search in freezing temperatures. More than 6,000 homes are reported damaged, many of them earthen houses built in the 20th century, with elderly residents among those trapped; experts warn of loess collapse and landslide risks.",
+          "ref": 39,
+          "source": "BBC World",
+          "tag": "灾害",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "习近平抵美出席 G20，会见欧盟领导人",
+          "title_en": "Xi arrives in US for G20, meets EU leaders",
+          "body_zh": "习近平抵达迈阿密出席 G20 峰会，特朗普未亲自接机，白宫据报降低了“习特会”的期待。峰会前习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩，告诫“多元化不等于去中国化”。",
+          "body_en": "Xi Jinping arrived in Miami for the G20 summit; Trump did not greet him personally, and the White House is reported to have lowered expectations for a Xi–Trump meeting. Ahead of the summit Xi met European Council President Costa and Commission President von der Leyen, warning that 'diversification does not mean de-sinicization.'",
+          "ref": 62,
+          "source": "Google 新闻中文",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yRURLcmFDeTZaZzhMbUtYVzNvckJCRlp6bkUtcXF5T1NDOWVpa0tYSFhfbS1keVhLRk9ha21Wb1BtS29GcnJlRmY4MDRNZ2p1SmNueGJtZ2N1bEItcUg3Z0tGZTNkaEXSAWxBVV95cUxQc1ZxSXAtTzFJWmxXWDc4cEFTZFhKSHR2VVd3SGFvVFVJUXF2S3AtbXlreG5hUXJ4bTBWQ2hlaGRHQUc2WVpNUlJZNkU2UlY3bjFnbHFoU1o2Z0NUd0lkZ0dWRWZ4a1EwX041UHI?oc=5"
+        },
+        {
+          "title_zh": "以色列新内阁批准调查 10 月 7 日袭击失职",
+          "title_en": "Israel's new cabinet approves inquiry into Oct 7 security failures",
+          "body_zh": "以色列新内阁批准就 2023 年 10 月 7 日哈马斯袭击中的安全失职展开调查。这是以色列首次调查当局的失误。",
+          "body_en": "Israel's new cabinet approved an inquiry into the security failures that enabled the Hamas-led attack of October 7, 2023. It is the first time Israel will investigate the authorities' failures.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "BP 以 36 亿美元退出北海，结束 60 年经营",
+          "title_en": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "body_zh": "BP 达成 36 亿美元交易，退出经营了 60 年的北海业务。此举预计将重新引发关于英国能源战略和油气产业前景的争论。",
+          "body_en": "BP has agreed a $3.6 billion deal to exit the North Sea after 60 years of operations. The move is likely to reignite debate over Britain's energy strategy and the future of its oil and gas industry.",
+          "ref": 50,
+          "source": "BBC Business",
+          "tag": "能源",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "印度西孟加拉邦煤矿爆炸，50 多名工人被困",
+          "title_en": "Explosion at India coal mine traps more than 50 workers",
+          "body_zh": "印度西孟加拉邦一处煤矿发生爆炸，50 多名工人据信被困井下。救援人员正争分夺秒搜寻幸存者。",
+          "body_en": "An explosion at a coal mine in West Bengal, India, has left more than 50 workers feared trapped underground. Rescuers are racing to find survivors.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "事故",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "Meta 解决 Instagram、Facebook 和 WhatsApp 的宕机，发言人称已“尽快”修复并致歉。",
+    "英国首相 Burnham 称“几乎可以确定”俄罗斯是 6 月英国能源行业网络攻击的幕后黑手。",
+    "法拉利车队领队瓦塞尔即日辞职。"
+  ],
+  "quick_en": [
+    "Meta resolved an outage affecting Instagram, Facebook and WhatsApp, saying it fixed the issues 'as quickly as possible' and apologising.",
+    "UK leader Burnham said Britain is 'almost certain' Russia was behind a June cyberattack on the UK energy sector.",
+    "Ferrari team principal Frédéric Vasseur resigned with immediate effect."
+  ]
+}
