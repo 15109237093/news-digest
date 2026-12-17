@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-17",
+  "subject": "AI 与科技日报 2026-12-17 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-16 00:00 → 2026-12-17 13:27 (UTC+8)",
+  "headline_zh": "谷歌10亿美元和解AI校园诉讼；美多州起诉OpenAI等；特朗普否决爱泼斯坦文件法案",
+  "headline_en": "Google settles school AI suit for $1B; states sue OpenAI, Anthropic, Google; Trump vetoes Epstein files bill",
+  "sections": [
+    {
+      "title_zh": "AI 与监管",
+      "title_en": "AI & Regulation",
+      "items": [
+        {
+          "title_zh": "谷歌10亿美元和解，学校可关闭AI搜索",
+          "title_en": "Google to pay $1B, let schools opt out of AI search",
+          "body_zh": "美国联邦贸易委员会（FTC）与谷歌达成和解，谷歌将支付10亿美元，并允许学校关闭其AI搜索功能。此前家长投诉谷歌在校园产品中强行植入AI模式，这一和解被视为对教育场景AI部署的首次重大约束。",
+          "body_en": "Google will pay $1 billion and let schools turn off its AI search features under an FTC settlement. The deal follows parent complaints about AI being forced into classroom products and sets an early limit on AI deployment in education.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "政策",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        },
+        {
+          "title_zh": "美多州起诉OpenAI、Anthropic、谷歌",
+          "title_en": "US states sue OpenAI, Anthropic and Google over 'ultrahazardous' AI",
+          "body_zh": "美国多个州对OpenAI、Anthropic和谷歌提起诉讼，指控它们推出“超危险”AI技术，危及公众安全。这是州级监管机构首次联合对头部AI公司发起此类诉讼，可能重塑AI产品的责任边界。",
+          "body_en": "A group of US states sued OpenAI, Anthropic and Google, alleging they released 'ultrahazardous' AI technology that endangers the public. It is the first coordinated state-level action of its kind against leading AI firms and could reshape liability rules for AI products.",
+          "ref": 94,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5"
+        },
+        {
+          "title_zh": "前研究员指OpenAI、Anthropic为竞争放宽安全标准",
+          "title_en": "Ex-researchers allege OpenAI, Anthropic bent safety standards",
+          "body_zh": "前OpenAI和Anthropic研究人员的宣誓证词称，商业压力、员工财务激励和激烈竞争削弱了两家公司自我监管AI安全的能力。这些证词可能成为监管机构和诉讼方的重要证据。",
+          "body_en": "Sworn statements from former OpenAI and Anthropic researchers allege that commercial pressure, employee financial incentives and fierce competition undermined the companies' ability to police their own AI safety practices. The testimony could become key evidence for regulators and litigants.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
+          "title_zh": "机器人流量首次超过人类",
+          "title_en": "Bots now outnumber humans on the internet",
+          "body_zh": "Cloudflare的年度互联网报告显示，机器人流量首次超过人类流量。互联网从未如此繁忙，但真实用户感受到的却是越来越冷清。",
+          "body_en": "Cloudflare's annual review finds bot traffic has surpassed human traffic for the first time. The internet has never been busier, yet it feels lonelier than ever for real users.",
+          "ref": 24,
+          "source": "MIT Tech Review",
+          "tag": "趋势",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+        },
+        {
+          "title_zh": "Meta的Muse可生成图像和视频",
+          "title_en": "Meta's Muse can now generate images and video",
+          "body_zh": "Meta的Muse智能体现在可以生成图像和视频，并分享到Meta旗下各社交应用。这意味着假日季将迎来新一轮AI生成内容泛滥。",
+          "body_en": "Meta's Muse agent can now generate images and video and share them across the company's social apps. Brace for another wave of AI-generated content this holiday season.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "产品",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        },
+        {
+          "title_zh": "俄用硅谷AI工具招募外国人赴乌作战",
+          "title_en": "Russia used Silicon Valley AI tools to recruit foreigners for Ukraine war",
+          "body_zh": "美国科技公司发现，俄罗斯招募人员利用它们的AI和社交媒体工具，引诱外国人前往乌克兰参战。这凸显了生成式AI在跨境招募和宣传中的滥用风险。",
+          "body_en": "US tech firms found Russian recruiters using their AI and social media tools to lure foreigners to fight in Ukraine. The case highlights how generative AI can be abused for cross-border recruitment and propaganda.",
+          "ref": 19,
+          "source": "Ars Technica",
+          "tag": "地缘",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+        }
+      ]
+    },
+    {
+      "title_zh": "硬件与产品",
+      "title_en": "Hardware & Products",
+      "items": [
+        {
+          "title_zh": "Vision Pro在苹果门店“像死产品”",
+          "title_en": "Vision Pro 'feels like a dead product' to Apple retail staff",
+          "body_zh": "苹果269家门店中仅3家仍在备货Vision Pro，彭博报道称多数美国门店已无法到店取货。苹果可能正在收缩该产品线，把注意力转向智能眼镜。",
+          "body_en": "Only 3 of Apple's 269 stores still stock the Vision Pro, and Bloomberg reports most US stores no longer offer in-store pickup. Apple may be scaling back the headset and shifting focus to smart glasses.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "硬件",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+        },
+        {
+          "title_zh": "特斯拉申请加州无人驾驶测试许可",
+          "title_en": "Tesla applies for driverless testing permit in California",
+          "body_zh": "特斯拉已申请无人驾驶测试许可，这是其在加州推出商业robotaxi服务漫长监管流程中的第二步。加州是特斯拉总部所在地，也是其robotaxi计划的关键市场。",
+          "body_en": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in California. The state is both Tesla's home base and a key market for its robotaxi ambitions.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "出行",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+        },
+        {
+          "title_zh": "LG电视固件被指针对评测网站调校",
+          "title_en": "LG TV firmware suggests tuning for reviews site, not real content",
+          "body_zh": "LG电视固件中出现了评测网站“RTINGS”的字样，引发外界质疑其性能调校是否专门针对评测场景而非日常观看。LG已就此作出解释。",
+          "body_en": "LG TV firmware contains references to the reviews site 'RTINGS,' raising questions about whether performance is tuned for review tests rather than real-world viewing. LG has offered an explanation.",
+          "ref": 18,
+          "source": "Ars Technica",
+          "tag": "硬件",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "特朗普在截止前否决爱泼斯坦文件法案",
+          "title_en": "Trump vetoes Epstein files bill minutes before deadline",
+          "body_zh": "特朗普在截止时间前几分钟否决了一项法案，该法案原本会强制其政府公开更多与已故性犯罪者爱泼斯坦相关的文件。此举可能引发国会与白宫的新一轮对抗。",
+          "body_en": "Trump vetoed a bill minutes before the deadline that would have compelled his administration to release more files connected to the late sex offender Jeffrey Epstein. The move is likely to trigger a new confrontation between Congress and the White House.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "政治",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "俄乌完成最大规模战俘交换，超2000人",
+          "title_en": "Largest Ukraine-Russia prisoner swap exceeds 2,000",
+          "body_zh": "俄乌在白俄罗斯完成自战争爆发以来最大规模的战俘交换，超过2000名战俘获释。美国特使库什纳和威特科夫到场见证。",
+          "body_en": "Ukraine and Russia completed their largest prisoner exchange since the war began, with more than 2,000 POWs swapped in Belarus. US envoys Jared Kushner and Steve Witkoff were present to witness the exchange.",
+          "ref": 47,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "NBA拟以210亿美元扩军至拉斯维加斯和西雅图",
+          "title_en": "NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal",
+          "body_zh": "NBA球队老板预计将批准向拉斯维加斯和西雅图授予扩军球队，交易规模约210亿美元。西雅图有望在2029年迎回超音速队，联盟将首次扩至32支球队。",
+          "body_en": "NBA owners are expected to award expansion teams to Las Vegas and Seattle in a deal worth about $21 billion. Seattle could see the SuperSonics return in 2029, taking the league to 32 teams for the first time.",
+          "ref": 65,
+          "source": "The Guardian Sport",
+          "tag": "体育",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "Linux被曝存在影响v4.20以来所有内核的提权漏洞。",
+    "加拿大通过C-22法案，VPN服务商Windscribe宣布撤离。",
+    "美国数据中心配套燃气电厂年排放或达8.64亿吨，相当于德国全年排放。"
+  ],
+  "quick_en": [
+    "A Linux privilege escalation flaw affects every kernel since v4.20.",
+    "Canada passed Bill C-22, and VPN provider Windscribe is leaving the country.",
+    "Gas plants planned for US datacenters could emit 864 million tons of greenhouse gases a year, comparable to Germany's annual emissions."
+  ]
+}
