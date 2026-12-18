@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-18",
+  "subject": "AI 与科技日报 2026-12-18 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-17 00:00 → 2026-12-18 12:52 (UTC+8)",
+  "headline_zh": "欧盟对TikTok开出20亿美元罚单；苹果与美光签85亿美元存储协议；美国国会推翻特朗普否决，爱泼斯坦档案法案成法",
+  "headline_en": "EU fines TikTok $2B; Apple and Micron sign $8.5B memory deal; US Congress overrides Trump veto on Epstein files bill",
+  "sections": [
+    {
+      "title_zh": "AI 与科技",
+      "title_en": "AI & Tech",
+      "items": [
+        {
+          "title_zh": "欧盟对TikTok开出20亿美元罚单，创DSA纪录",
+          "title_en": "EU fines TikTok $2 billion in record DSA penalty",
+          "body_zh": "欧盟依据《数字服务法》对TikTok处以约20亿美元罚款，指其“成瘾性设计”违规，这是该法实施以来最大一笔罚单。TikTok表示将上诉。",
+          "body_en": "The European Commission fined TikTok roughly $2 billion under the Digital Services Act over its 'addictive design,' the largest penalty yet under the law. TikTok plans to appeal.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "监管",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+        },
+        {
+          "title_zh": "苹果与美光签85亿美元协议，采购美国产存储芯片",
+          "title_en": "Apple and Micron sign $8.5B deal for US-made memory",
+          "body_zh": "苹果与美光宣布85亿美元协议，为苹果自研调制解调器供应美国本土生产的存储芯片，预计2028年开始量产。这是美国推动芯片制造回流的最新一笔大单。",
+          "body_en": "Apple and Micron announced an $8.5 billion deal for US-made memory chips for Apple's in-house modems, with production expected to begin in 2028. It is the latest large commitment in the push to reshore chip manufacturing.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "硬件",
+          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+        },
+        {
+          "title_zh": "Mistral发布5 Nano与Flash两款模型",
+          "title_en": "Mistral releases 5 Nano and Flash models",
+          "body_zh": "法国AI公司Mistral推出Mistral 5 Nano和Flash两款新模型，继续主打轻量、低成本的路线。具体参数与定价尚待官方页面确认。",
+          "body_en": "French AI firm Mistral launched two new models, Mistral 5 Nano and Flash, continuing its push into lightweight, low-cost models. Detailed specs and pricing are yet to be confirmed on its site.",
+          "ref": 4,
+          "source": "Hacker News",
+          "tag": "AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title_zh": "Thinking Machines实时AI模型进入有限预览",
+          "title_en": "Thinking Machines opens limited preview of real-time AI model",
+          "body_zh": "Murati创办的Thinking Machines在首次展示约七个月后，终于把实时AI模型放进了有限预览。经历动荡一年后，这是该公司拿出的一个虽小但实在的进展。",
+          "body_en": "Murati's Thinking Machines has launched its real-time AI model in limited preview, about seven months after first showing it. After a bumpy year, it's a small but real win for the startup.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "AI",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        },
+        {
+          "title_zh": "1Password自动填充被曝泄露姓名、邮箱和部分卡号",
+          "title_en": "1Password autofill leaked names, emails and partial card numbers",
+          "body_zh": "安全公司Terra披露，1Password的自动填充功能存在信息泄露问题，涉及姓名、邮箱和部分银行卡号。1Password尚未公开回应，影响范围有待确认。",
+          "body_en": "Security firm Terra reported that 1Password's autofill feature leaked names, email addresses and partial card numbers. 1Password has not publicly responded, and the scope of exposure is still unclear.",
+          "ref": 5,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+        },
+        {
+          "title_zh": "Keycloak曝认证绕过与账户接管漏洞",
+          "title_en": "Keycloak hit by authentication bypass and account takeover flaw",
+          "body_zh": "开源身份认证系统Keycloak被曝存在认证绕过漏洞，可导致账户被接管，已收录进美国国家漏洞数据库（CVE-2026-127227）。使用该系统的企业需尽快排查。",
+          "body_en": "Open-source identity system Keycloak has a vulnerability that allows authentication bypass and account takeover, now listed as CVE-2026-127227 in the US NVD. Organizations running it should check their exposure.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        },
+        {
+          "title_zh": "纽约市通过《配送保护法》，限制亚马逊末端配送",
+          "title_en": "NYC passes Delivery Protection Act targeting Amazon's last-mile deliveries",
+          "body_zh": "纽约市议会通过《配送保护法》，据《纽约时报》报道，这是美国首个监管亚马逊等公司“最后一公里配送”的城市立法。亚马逊此前数周通过快递标签、网站横幅和推送通知公开反对。",
+          "body_en": "The New York City Council passed the Delivery Protection Act, which the New York Times says makes it the first US city to regulate last-mile deliveries by Amazon and others. Amazon had opposed the bill for weeks via shipping labels, website banners and push notifications.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "政策",
+          "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+        },
+        {
+          "title_zh": "Netflix拿下2030、2034两届男足世界杯美国独家转播权",
+          "title_en": "Netflix lands exclusive US rights to 2030 and 2034 men's World Cups",
+          "body_zh": "Netflix宣布获得2030年和2034年男足世界杯在美国的英语和西班牙语独家转播权，两届共104场比赛全部在Netflix直播。这是流媒体平台首次拿下世界杯美国版权。",
+          "body_en": "Netflix secured exclusive English- and Spanish-language US broadcast rights to the 2030 and 2034 men's World Cups, with all 104 matches streaming on the platform. It is the first time a streaming service has held US World Cup rights.",
+          "ref": 16,
+          "source": "The Verge",
+          "tag": "市场",
+          "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "美国国会推翻特朗普否决，爱泼斯坦档案法案成法",
+          "title_en": "Congress overrides Trump veto, Epstein files bill becomes law",
+          "body_zh": "美国国会推翻了特朗普对爱泼斯坦档案相关法案的否决，法案正式生效。特朗普此前称该法案危及受害者隐私、让官员面临法律“攻击”，这次否决被推翻是对他的罕见公开驳斥。",
+          "body_en": "The US Congress overrode President Trump's veto of the Epstein files bill, making it law. Trump had argued it risked victims' privacy and exposed officials to legal 'attack'; the override is a rare public rebuke.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "政治",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "菲律宾副总统莎拉·杜特尔特被弹劾定罪，禁选总统",
+          "title_en": "Philippine VP Sara Duterte convicted in impeachment vote, barred from presidency",
+          "body_zh": "菲律宾副总统莎拉·杜特尔特在弹劾审判中被定罪，并被禁止竞选总统。这一结果将重塑2028年菲律宾大选的格局。",
+          "body_en": "Philippine Vice President Sara Duterte was convicted in an impeachment vote and barred from running for president. The outcome reshapes the field for the 2028 election.",
+          "ref": 90,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTg1WDE5eWpPQWV4ZGpyVFdKUXlJQVB4Q0RDSmM5TmdoYmJEamhiLUtUeVRrbmNVeHZhTnBnNkJiaHZiZHRmN2VKMnh0eEtuM2UyT0ljSVpUUjV5M2NwWndidkZYdlduaDRCZ3p3REpqMXoxSmFyWHhzRUNMNXJ2T0VkdzdPZEY4c2JneVlJYXdMM0hubnpNRHRQNTFTRHFLa3p0UWFzMWdWdXM?oc=5"
+        },
+        {
+          "title_zh": "伊朗单日袭击八艘油轮，创开战以来纪录",
+          "title_en": "Iran hits eight oil tankers in a single day, a wartime record",
+          "body_zh": "据半岛电视台报道，伊朗在霍尔木兹海峡一天内袭击八艘油轮，为开战以来单日最高。彭博社称石油运输目前仍保持稳定。",
+          "body_en": "Iran attacked eight oil tankers in the Strait of Hormuz in one day, the highest single-day toll since the war began, Al Jazeera reported. Bloomberg says oil flows are still holding up.",
+          "ref": 86,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5"
+        },
+        {
+          "title_zh": "英国首相伯纳姆公布计划：废除上议院，改设民选参议院",
+          "title_en": "UK PM Burnham unveils plan to abolish House of Lords for elected Senate",
+          "body_zh": "英国首相伯纳姆公布十年计划，拟废除有700年历史的上议院，代之以间接选举产生的参议院。白金汉宫就细节寻求保证，伯纳姆称有信心回应。",
+          "body_en": "UK Prime Minister Burnham set out a 10-year plan to replace the 700-year-old House of Lords with an indirectly elected Senate. Buckingham Palace sought assurances on details, and Burnham said he is confident he can address them.",
+          "ref": 85,
+          "source": "Google News World",
+          "tag": "政治",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "加密货币盗窃今年突破90亿美元创历史新高，其中63亿美元与币安交易所遭窃有关。",
+    "联合国损失与损害气候基金选出首批五个受援国：亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图。",
+    "OpenAI据报推迟智能音箱发布，正评估其商业用途。"
+  ],
+  "quick_en": [
+    "Crypto thefts topped $9 billion this year, a record, with $6.3 billion tied to an unprecedented heist on Binance.",
+    "The UN loss and damage climate fund picked its first five recipients: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu.",
+    "OpenAI reportedly delayed its smart speaker as it weighs potential business uses."
+  ]
+}
