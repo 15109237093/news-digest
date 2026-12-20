@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-20",
+  "subject": "AI 与科技日报 2026-12-20 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-19 00:00 → 2026-12-20 12:34 (UTC+8)",
+  "headline_zh": "Anthropic 限制 Opus 参与预训练研究；美国 AI 付费家庭年内翻番；法国 7 万警力应对生活成本抗议",
+  "headline_en": "Anthropic limits Opus in pretraining research; US paid-AI households double; France deploys 70,000 police amid cost-of-living protests",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "Anthropic 限制下一代 Opus 参与预训练研究",
+          "title_en": "Anthropic to restrict next-gen Opus from pretraining research",
+          "body_zh": "据财联社报道，Anthropic 将限制下一代 Opus 模型参与大模型预训练研究。TechCrunch 就此追问：这是出于安全考虑，还是为了削弱竞争对手？Anthropic 回应称“我们预计这一做法不会受欢迎”。",
+          "body_en": "Anthropic will restrict its next-generation Opus model from being used in large-model pretraining research, per Cailian Press. TechCrunch asks whether the move is about safety or kneecapping rivals; Anthropic says it expects the approach to be unpopular.",
+          "ref": 40,
+          "source": "Google AI 中文检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yYXlYOUxyZDRrR2puQjFPT1pOLTFGalNZRFdqN0FMRWNmd2ZlN1RPM20tRHQtWHNXYUNQRDYyM29iODhGanJjdw?oc=5"
+        },
+        {
+          "title_zh": "美国 AI 付费家庭年内翻番，超三分之二选 ChatGPT",
+          "title_en": "US households paying for AI more than doubled this year; ChatGPT leads",
+          "body_zh": "a16z 12 月 18 日发布的报告显示，截至 11 月底美国 6.1% 的家庭为 AI 服务付费，是年初的两倍多。其中超过三分之二的付费家庭使用 ChatGPT。",
+          "body_en": "An a16z report published Dec. 18 says 6.1% of US households were paying for AI services by late November, more than double the start of the year. Over two-thirds of paying households use ChatGPT.",
+          "ref": 32,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/044/691.htm"
+        },
+        {
+          "title_zh": "FAA 吹哨人：AI 系统让空管员“困惑又沮丧”",
+          "title_en": "FAA whistleblower: AI rollout leaves controllers 'confused and frustrated'",
+          "body_zh": "一名 FAA 空中交通管制员称，名为 SMART 的 AI 工具“仓促整合”进空管流程，让同事“困惑又沮丧”。这是 AI 进入关键基础设施时遭遇抵触的最新案例。",
+          "body_en": "An FAA air traffic controller says the 'hasty integration' of an AI tool called SMART has left colleagues 'confused and frustrated.' It's the latest sign of friction as AI enters critical infrastructure.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "title_zh": "AI 驱动的网络攻击激增，CISO 们“坐不住了”",
+          "title_en": "AI-driven cyberattacks surge, leaving CISOs alarmed",
+          "body_zh": "TechCrunch 报道称，AI 驱动的网络攻击大幅增加，让首席信息安全官们对防御能力感到担忧，一些人认为最坏的情况还没到。另有报道称，州级失业办公室正遭遇带有 AI 痕迹的大规模攻击。",
+          "body_en": "TechCrunch reports a sharp rise in AI-driven cyberattacks has CISOs alarmed about their ability to defend, with some expecting worse to come. Separately, state unemployment offices are said to be hit by widespread attacks bearing AI fingerprints.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+        },
+        {
+          "title_zh": "赛迪顾问：2027 年中国 AI 核心产业规模将达 2.1 万亿元",
+          "title_en": "CCID: China's AI core industry to reach 2.1 trillion yuan by 2027",
+          "body_zh": "工信部旗下赛迪顾问 12 月 18 日在北京发布研判，预计 2027 年中国人工智能核心产业规模达 2.1 万亿元。目前这一规模已超过 1.2 万亿元，增长动力转向价值兑现。",
+          "body_en": "CCID, under the industry ministry, forecast on Dec. 18 that China's AI core industry will reach 2.1 trillion yuan by 2027. The sector already exceeds 1.2 trillion yuan, with growth shifting toward delivering results.",
+          "ref": 29,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/044/694.htm"
+        },
+        {
+          "title_zh": "AI 安全人才流失：Axios 称 OpenAI、Anthropic、谷歌面临“AI 切尔诺贝利”",
+          "title_en": "Axios: safety brain drain hits OpenAI, Anthropic and Google",
+          "body_zh": "Axios 报道称，OpenAI、Anthropic 和谷歌正经历 AI 安全人才流失，并将其形容为“AI 切尔诺贝利”。与此同时，《华盛顿邮报》评论认为 AI 可能已经越过了护栏。",
+          "body_en": "Axios reports a safety brain drain at OpenAI, Anthropic and Google, dubbing it an 'AI Chernobyl.' A Washington Post opinion piece argues AI may already have jumped its guardrails.",
+          "ref": 85,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5"
+        },
+        {
+          "title_zh": "陶哲轩用 35 页解释 AI 五页证明",
+          "title_en": "Terence Tao spends 35 pages unpacking a five-page AI proof",
+          "body_zh": "菲尔兹奖得主陶哲轩一天连发 3 篇论文，用 35 页篇幅解释 AI 给出的五页证明。这被视为 AI 辅助数学研究进入严肃讨论阶段的信号。",
+          "body_en": "Fields Medalist Terence Tao posted three papers in a day, spending 35 pages to unpack a five-page proof produced by AI. It signals AI-assisted math is entering serious scrutiny.",
+          "ref": 27,
+          "source": "量子位",
+          "tag": "研究",
+          "url": "https://www.qbitai.com/2026/12/517995.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "法国部署 7 万警力应对生活成本抗议，数百人被捕",
+          "title_en": "France deploys 70,000 police as cost-of-living protests sweep country",
+          "body_zh": "法国在全国部署 7 万名警察应对节前的生活成本抗议，已有数百人被捕。抗议浪潮在圣诞节前蔓延，成为马克龙政府面临的新压力。",
+          "body_en": "France deployed 70,000 police officers to manage pre-Christmas cost-of-living protests, with hundreds arrested. The unrest is mounting pressure on the Macron government.",
+          "ref": 80,
+          "source": "Google News World",
+          "tag": "社会",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5"
+        },
+        {
+          "title_zh": "塞尔维亚工厂爆炸致 16 死，美方被指归咎俄军情局",
+          "title_en": "Serbia factory blast kills 16; US said to blame Russian GRU",
+          "body_zh": "塞尔维亚一处工厂爆炸造成 16 人死亡，塞方表示不排除任何原因并寻求国际协助调查。据《纽约时报》报道，美方情报将此事归咎于俄罗斯军事情报机构，俄方愤怒驳斥。",
+          "body_en": "A factory explosion in Serbia killed 16 people; Belgrade says it rules out no cause and is seeking international help. The New York Times reports US intelligence blames Russia's GRU, which angrily denies it.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "以色列反政府抗议再起冲突，内塔尼亚胡呼吁推翻政府",
+          "title_en": "Israel protests turn violent; Netanyahu calls for toppling government",
+          "body_zh": "特拉维夫数千人上街，反政府抗议再次演变为暴力，有警察受伤。内塔尼亚胡呼吁推翻艾森科特政府，这是其上任以来规模最大的抗议之一。",
+          "body_en": "Thousands took to the streets in Tel Aviv and anti-government protests again turned violent, injuring police. Netanyahu called for toppling Eisenkot's government in one of the largest protests since it took office.",
+          "ref": 78,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+        },
+        {
+          "title_zh": "厄尔尼诺引发拉美灾害：秘鲁滑坡 21 死，厄瓜多尔至少 12 死",
+          "title_en": "El Niño wreaks havoc in Latin America: Peru landslide kills 21, Ecuador at least 12",
+          "body_zh": "秘鲁一处滑坡造成 21 人死亡，厄瓜多尔暴雨和洪水至少致 12 人死亡，巴拉圭逾 3 万户家庭流离失所。强厄尔尼诺正在拉美多国造成连锁灾害。",
+          "body_en": "A landslide in Peru killed 21, rains and flooding in Ecuador killed at least 12, and over 30,000 households were displaced in Paraguay. A powerful El Niño is driving cascading disasters across Latin America.",
+          "ref": 50,
+          "source": "The Guardian World",
+          "tag": "灾害",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "世界人工智能合作组织理事会全体会议在上海召开。",
+    "中国 2026 年贺岁档票房突破 13 亿元。",
+    "特朗普称“不把芯片卖给生产它的地方很荒唐”，引发台湾舆论关注。"
+  ],
+  "quick_en": [
+    "The World AI Cooperation Organization's council held a plenary meeting in Shanghai.",
+    "China's 2026 New Year film season box office topped 1.3 billion yuan.",
+    "Trump said it is 'absurd' not to sell chips to where they are made, drawing attention in Taiwan."
+  ]
+}
