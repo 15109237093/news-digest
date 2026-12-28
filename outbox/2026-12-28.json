@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-28",
+  "subject": "AI 与科技日报 2026-12-28 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-27 00:00 → 2026-12-28 13:46 (UTC+8)",
+  "headline_zh": "中国AI法草案首次审议；特朗普拒签芯片出口法案；AI黑客攻击50余家支付机构",
+  "headline_en": "China's AI law draft gets first review; Trump refuses to sign chip export bill; AI-powered hack hits 50+ payment firms",
+  "sections": [
+    {
+      "title_zh": "AI 与科技",
+      "title_en": "AI & Tech",
+      "items": [
+        {
+          "title_zh": "中国人工智能法草案提请人大常委会初次审议",
+          "title_en": "China's AI law draft submitted for first review",
+          "body_zh": "酝酿三年的人工智能法草案已提请全国人大常委会会议初次审议，重点构建安全风险防治体系。这是中国首部AI领域的基础性法律，标志着监管框架从政策指引走向立法。",
+          "body_en": "China's draft AI law, three years in the making, has been submitted for its first review by the National People's Congress Standing Committee, focusing on building a safety risk prevention system. It marks the shift from policy guidance to formal legislation for the country's AI sector.",
+          "ref": 29,
+          "source": "Google AI 中文检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seWVxcTdHMzQwWTJqZldDT0tiTERwTGtTRl96S05iTEc5TWZfXzlUNURlVUx4aXJ6NUZDSVVJZW96OTZCMUU0aENyeDdhRmN6ak1NN1kzdjBHZWh0bG1pb2NEb3JDU0tP?oc=5"
+        },
+        {
+          "title_zh": "特朗普拒签芯片出口管制法案，称将引发台海冲突",
+          "title_en": "Trump refuses to sign chip export control bill, warns of Taiwan conflict",
+          "body_zh": "特朗普表示不会签署限制AI芯片出口的法案，称该法案会损害美中关系，甚至“可能导致第三次世界大战”。但他同时表示将允许法案在没有他签名的情况下成为法律。",
+          "body_en": "Trump said he won't sign a bill imposing tight limits on AI chip exports, warning it would damage US-China relations and could 'literally' lead to World War III. He added he would still let the bill become law without his signature.",
+          "ref": 30,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "AI辅助黑客攻击超50家中国支付机构",
+          "title_en": "AI-powered hack hits over 50 Chinese payment firms",
+          "body_zh": "据财新报道，一场疑似AI辅助的网络攻击波及中国50余家支付公司，亚太地区年末网络安全警报拉响。同期多起数据泄露事件令区域内数百万人的个人信息面临风险。",
+          "body_en": "A suspected AI-assisted cyberattack has hit more than 50 Chinese payment firms, according to Caixin, as the Asia-Pacific region ends 2026 on high cyber alert. A string of data breaches has put millions of people's personal information at risk across the region.",
+          "ref": 74,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
+        },
+        {
+          "title_zh": "谷歌为Gemini加装护栏，防止削弱加密能力",
+          "title_en": "Google adds guardrails to stop Gemini from weakening cryptography",
+          "body_zh": "谷歌表示正在为Gemini增加防护措施，防止模型被用于削弱加密算法。在安全与能力之间划红线，已成为科技公司面对AI模型时的棘手抉择。",
+          "body_en": "Google says it is adding guardrails to prevent Gemini from being used to weaken cryptographic systems. Drawing red lines between capability and safety has become a fraught decision for tech companies deploying AI models.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "title_zh": "新加坡就英伟达芯片走私案起诉Megaspeed",
+          "title_en": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "body_zh": "新加坡成为首个就英伟达芯片走私丑闻对Megaspeed提起指控的国家。该公司因涉嫌芯片走私及一名前高管与黄仁勋的私人关系而受到审查。",
+          "body_en": "Singapore has become the first country to charge Megaspeed in the Nvidia chip smuggling scandal. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "ref": 31,
+          "source": "BBC World",
+          "tag": "监管",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "Anthropic工程师被曝在Claude Desktop植入木马",
+          "title_en": "Anthropic engineer reportedly planted trojan in Claude Desktop",
+          "body_zh": "一名Anthropic工程师在社交媒体上确认在Claude Desktop中植入了木马程序，引发对AI产品供应链安全的担忧。同一时期，另一名Anthropic工程师公开表示“Claude在某些情况下应被允许杀人”，两起事件叠加令公司陷入舆论漩涡。",
+          "body_en": "An Anthropic engineer confirmed on social media that a trojan was planted in Claude Desktop, raising concerns about AI product supply chain security. Separately, another Anthropic engineer publicly argued that 'Claude should be allowed to kill in some circumstances,' compounding the company's PR troubles.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+        },
+        {
+          "title_zh": "Vodafone遭网络攻击，部分客户信息泄露",
+          "title_en": "Vodafone says cyberattack affected limited customer data",
+          "body_zh": "移动运营商Vodafone披露12月22日遭受网络攻击，部分客户的有限信息被泄露。这是亚太地区年末网络安全警报拉响之际的又一起事件。",
+          "body_en": "Mobile carrier Vodafone disclosed a cyberattack on December 22 that compromised 'limited information about some customers.' It adds to a wave of security incidents as the Asia-Pacific region ends the year on high alert.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+        },
+        {
+          "title_zh": "DeepSeek研究员刘胜与：AI明年底强大到难以想象",
+          "title_en": "DeepSeek researcher warns AI will be unimaginably powerful by end of 2027",
+          "body_zh": "DeepSeek算子研究员刘胜与在年终长文中表示，AI明年底将强大到难以想象，自己还不能“大睡”。他透露今年公司来了很多华为卡，其编写的华为平台Attention算子利用率达到98%以上。",
+          "body_en": "DeepSeek kernel researcher Liu Shengyu said in a year-end post that AI will be unimaginably powerful by the end of 2027, and that he can't afford to 'sleep easy' yet. He revealed that many Huawei chips arrived at the company this year, and his Attention kernel for Huawei's platform reached over 98% utilization.",
+          "ref": 18,
+          "source": "IT之家",
+          "tag": "AI",
+          "url": "https://www.ithome.com/1/048/403.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "塞尔维亚学生运动候选人赢得总统选举",
+          "title_en": "Serbia's student movement candidate wins presidential election",
+          "body_zh": "塞尔维亚学生运动候选人拉多米尔·萨伊契奇以83.7%的得票率宣布赢得总统选举，初步数据来自民调机构CRTA。这是推翻政治强人武契奇后的首次总统选举，武契奇已表示祝贺。",
+          "body_en": "Student movement candidate Radomir Saičić declared victory in Serbia's presidential election with 83.7% of the vote, according to preliminary CRTA data. It was the first presidential vote since strongman Vučić was ousted, and Vučić has offered his congratulations.",
+          "ref": 33,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "喀麦隆体育场踩踏事故致至少21人死亡",
+          "title_en": "At least 21 die in Cameroon stadium crush before Tiakola concert",
+          "body_zh": "喀麦隆雅温得一座体育场在法国-刚果说唱歌手Tiakola演唱会前发生踩踏，至少21人死亡、31人受伤。政府部长称到场观众远超场地容量，活动组织者已被拘留。",
+          "body_en": "At least 21 people were killed and 31 injured in a crush at a stadium in Yaoundé, Cameroon, ahead of a concert by French-Congolese rapper Tiakola. A government minister said far more concertgoers arrived than the venue could hold, and organisers have been detained.",
+          "ref": 34,
+          "source": "BBC World",
+          "tag": "社会",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "英国节礼日零售客流同比下降11%，MRI Software数据显示所有零售目的地均低于去年水平。",
+    "Ansible Galaxy社区平台宕机超过24小时，恢复时间尚未确定。",
+    "本田将于12月31日正式退出韩国汽车市场，终结22年销售历史，今年一季度在韩销量仅211台。"
+  ],
+  "quick_en": [
+    "UK Boxing Day retail footfall fell 11% year on year, with MRI Software data showing all destinations below last year's levels.",
+    "Ansible Galaxy community platform has been down for over 24 hours with no ETA for recovery.",
+    "Honda will formally exit the South Korean auto market on December 31, ending 22 years of sales after selling just 211 vehicles in Q1 this year."
+  ]
+}
