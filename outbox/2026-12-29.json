@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29",
+  "subject": "AI 与科技日报 2026-12-29 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-28 00:00 → 2026-12-29 14:46 (UTC+8)",
+  "headline_zh": "特朗普放行AI芯片出口管制法案，美国空袭古巴引发国际谴责",
+  "headline_en": "Trump lets AI chip export controls become law without signing; US strikes on Cuba draw global condemnation",
+  "sections": [
+    {
+      "title_zh": "AI 与科技",
+      "title_en": "AI & Tech",
+      "items": [
+        {
+          "title_zh": "特朗普拒签AI芯片出口管制法案，但任其生效",
+          "title_en": "Trump refuses to sign AI chip export control bill but lets it become law",
+          "body_zh": "特朗普周日表示不会签署限制中国获取先进AI芯片的《出口管制现代化法案》，称其“方向错误”且会“严重损害对华关系”，但允许法案不经签署自动生效。这意味着对华AI芯片出口限制将正式写入法律，而非仅靠行政令。",
+          "body_en": "President Trump said Sunday he won't sign the Export Controls Modernization Act limiting China's access to advanced AI chips, calling it \"misguided\" and damaging to US-China ties, but will let it become law without his signature. The move locks the restrictions into statute rather than leaving them to executive discretion.",
+          "ref": 15,
+          "source": "The Verge",
+          "tag": "政策",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "title_zh": "Megaspeed在新加坡被刑事起诉，涉1.62亿美元英伟达芯片",
+          "title_en": "Megaspeed faces criminal charges in Singapore over $162M Nvidia chip transfer",
+          "body_zh": "新加坡已就涉嫌非法转移约1.62亿美元含英伟达芯片的服务器对Megaspeed提起刑事指控，该公司与英伟达丑闻相关。此案独立于美国的出口调查，公司将于2月底再次出庭。",
+          "body_en": "Singapore has charged Megaspeed, the firm tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the US export investigation, and the company is due back in court in late February.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "监管",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "title_zh": "Springer Nature遭网络攻击，网站停摆多日",
+          "title_en": "Springer Nature websites down for days after cyberattack",
+          "body_zh": "施普林格·自然在12月24日检测到网络攻击后，Nature、BioMed Central等网站已连续数日无法访问，公司称已“主动暂停部分系统”配合调查。作为全球最大的学术出版商之一，其服务中断直接影响科研人员的文献获取。",
+          "body_en": "Springer Nature's Nature, BioMed Central and other sites have been unavailable for days after the publisher detected a cyberattack on December 24, with the company saying it \"proactively suspended some systems\" during the investigation. The outage at one of the world's largest academic publishers directly disrupts researchers' access to literature.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "安全",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+        },
+        {
+          "title_zh": "谷歌给Gemini数学能力上锁，触碰三条红线直接拒答",
+          "title_en": "Google puts guardrails on Gemini's math abilities, refusing certain queries outright",
+          "body_zh": "谷歌为Gemini的数学能力设置了三条红线，一旦用户请求触碰即直接拒答。此举被外界解读为对模型在敏感数学问题上被滥用的防范，具体红线内容尚待官方说明。",
+          "body_en": "Google has imposed three red lines on Gemini's math capabilities, with the model refusing to answer queries that cross them. The move is seen as a guard against misuse of the model on sensitive mathematical problems, though the exact boundaries await official clarification.",
+          "ref": 25,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/12/519945.html"
+        },
+        {
+          "title_zh": "Perplexity用猜词游戏给前沿AI模型“测速”",
+          "title_en": "Perplexity uses a word-guessing game to measure frontier AI capabilities",
+          "body_zh": "Perplexity提出一种通过猜词游戏精确衡量前沿AI模型能力的方法，TechCrunch报道称OpenAI认为这有助于给AI研究“限速”，但研究者也指出其中存在盲点。这类评测试图在能力评估与安全监管之间架起可量化的桥梁。",
+          "body_en": "Perplexity is offering a word-guessing game as a way to accurately measure frontier AI models' capabilities, with TechCrunch reporting that OpenAI thinks it could help put a \"speed limit\" on AI research — though researchers see blind spots. The effort aims to build a quantifiable bridge between capability evaluation and safety oversight.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "AI",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "title_zh": "MiniMax公开AI管家Bunny架构：一个窗口统筹20项并行任务",
+          "title_en": "MiniMax unveils Bunny architecture, juggling 20 parallel tasks in one window",
+          "body_zh": "MiniMax披露其AI管家Bunny的底层架构，通过一条可持续数月的主对话，最多同时推进20项独立任务。这显示国内厂商正把“长期记忆+多任务编排”作为智能体产品的核心卖点。",
+          "body_en": "MiniMax has disclosed the underlying architecture of its AI assistant Bunny, which uses a single main conversation lasting months to advance up to 20 independent tasks in parallel. It signals that Chinese firms are betting on long-term memory plus multi-task orchestration as the core selling point for agent products.",
+          "ref": 27,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/12/519897.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "美国空袭古巴，特朗普称“可能一路打到底”",
+          "title_en": "US strikes Cuba; Trump says US 'may go all the way'",
+          "body_zh": "特朗普在周一对古巴发动空袭后警告美国“可能一路打到底”，暗示可能推动推翻古巴政府；古巴领导人誓言绝不投降，中国和欧盟等谴责袭击违反国际法。美国国会民主党人则推动战争权力决议，威胁限制军事拨款。",
+          "body_en": "After Monday's airstrikes on Cuba, Trump warned the US \"may go all the way,\" signaling a possible push to topple the island's communist government. Cuba's leader vowed never to surrender while China and the EU condemned the strikes as a violation of international law, and top Democrats pushed a war powers measure threatening to curb military funding.",
+          "ref": 52,
+          "source": "The Guardian World",
+          "tag": "地缘",
+          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+        },
+        {
+          "title_zh": "塞尔维亚学生运动候选人以83.7%得票当选总统",
+          "title_en": "Serbia's student-backed candidate wins presidency with 83.7% of vote",
+          "body_zh": "塞尔维亚学生名单候选人拉多米尔·赛契奇根据民调机构CRTA的初步数据获得83.7%的选票，学生主导的运动宣布在总统选举中获胜。这场选举被视为对现政权的一次“政治地震”，也可能影响塞尔维亚与以色列的紧密关系。",
+          "body_en": "Student List candidate Radomir Saičić secured 83.7% of the vote according to preliminary data from pollster CRTA, and the student-led movement declared victory in Serbia's presidential election. The result is being described as a political earthquake that could also affect Serbia's close ties with Israel.",
+          "ref": 48,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "普京承认俄巡航导弹误入芬兰领空，称技术故障",
+          "title_en": "Putin admits Russian cruise missile entered Finnish airspace, blames technical fault",
+          "body_zh": "普京在与芬兰总统斯图布通电话后承认一枚俄罗斯巡航导弹进入芬兰领空，称是技术错误所致，并表示将彻查。这是俄方罕见地公开承认领空侵犯，或为缓和与芬兰的紧张关系。",
+          "body_en": "After a phone call with Finnish President Alexander Stubb, Putin admitted a Russian cruise missile entered Finnish airspace, blaming a technical error and promising a full investigation. It is a rare public acknowledgment of an airspace violation by Moscow and may be aimed at easing tensions with Finland.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "喀麦隆雅温得体育场发生踩踏，至少21人死亡、31人受伤，事发时歌迷正排队等待法国-刚果说唱歌手Tiakola的演出。",
+    "日本处决2016年相模原护理院杀人案凶手，该案致19人死亡，是日本现代史上最严重的袭击事件。",
+    "俄罗斯对乌克兰发动新一轮打击，造成4人死亡并引发新的停电，时值计划中的停火之前。"
+  ],
+  "quick_en": [
+    "At least 21 people were killed and 31 injured in a crush at a stadium in Yaoundé, Cameroon, as fans queued for a concert by French-Congolese rapper Tiakola.",
+    "Japan executed the man behind the 2016 Sagamihara care home attack that killed 19 people, the deadliest attack in the country's modern history.",
+    "Russian strikes on Ukraine killed four people and brought new blackouts ahead of a planned ceasefire."
+  ]
+}
