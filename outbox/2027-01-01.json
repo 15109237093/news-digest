@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-01",
+  "subject": "AI 与科技日报 2027-01-01 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-31 00:00 → 2027-01-01 14:15 (UTC+8)",
+  "headline_zh": "美国禁中国车15年，中方反制；SpaceX全年136发；AI开始自己搞数学",
+  "headline_en": "US bans Chinese cars for 15 years, Beijing vows retaliation; SpaceX flies 136 missions; AI invents strange math",
+  "sections": [
+    {
+      "title_zh": "AI 与科技",
+      "title_en": "AI & Tech",
+      "items": [
+        {
+          "title_zh": "美国禁中国网联汽车15年，中方称将反制",
+          "title_en": "US bans Chinese connected cars for 15 years; Beijing vows countermeasures",
+          "body_zh": "特朗普于12月30日签署《2026年网联汽车安全法案》，自2027年起禁止与中国相关的机动车及软件进入美国市场，2030年起禁令延伸至网联系统硬件，期限15年且可延长。中国汽车工业协会与商务部1月1日先后表态坚决反对，称将适时公布反制措施。",
+          "body_en": "Trump signed the Connected Vehicle Security Act on Dec. 30, barring China-linked vehicles and software from the US market starting in 2027, with the ban extending to connected-system hardware in 2030 and lasting 15 years. Both the China Association of Automobile Manufacturers and the Commerce Ministry condemned the move on Jan. 1, with Beijing promising countermeasures in due course.",
+          "ref": 28,
+          "source": "IT之家",
+          "tag": "政策",
+          "url": "https://www.ithome.com/1/050/759.htm"
+        },
+        {
+          "title_zh": "SpaceX 2026年发射136次，单枚火箭复用37次",
+          "title_en": "SpaceX flew 136 missions in 2026, reusing one booster 37 times",
+          "body_zh": "SpaceX 1月1日公布2026年成绩：猎鹰9号133次、猎鹰重型3次，另有5次星舰飞行，平均约2.7天发射一次。一枚猎鹰9号一级火箭完成第37次发射与着陆，创下复用纪录；龙飞船全年送8名宇航员上国际空间站并执行两次货运补给。",
+          "body_en": "SpaceX said on Jan. 1 it flew 133 Falcon 9 missions and three Falcon Heavy launches in 2026, plus five Starship flights — roughly one launch every 2.7 days. One Falcon 9 first stage completed its 37th launch and landing, a reuse record, while Dragon carried eight astronauts to the ISS and flew two cargo resupply missions.",
+          "ref": 29,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/050/757.htm"
+        },
+        {
+          "title_zh": "AI 开始产出连专家都觉得奇怪的数学",
+          "title_en": "AI is producing math that even experts find strange",
+          "body_zh": "TechCrunch 报道称，AI 系统正在提出一种专家也感到陌生的新数学思路，意味着模型开始产出带有自身印记的原创想法。这类成果如何验证、由谁署名，仍是悬而未决的问题。",
+          "body_en": "TechCrunch reports that AI systems are now generating a strange new kind of mathematics, suggesting models are producing original ideas of their own. How such results get verified — and credited — remains an open question.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "title_zh": "NSA 罕见公开警告 AI 对数字安全的威胁",
+          "title_en": "NSA issues rare public warning on AI's threat to digital security",
+          "body_zh": "美国国家安全局就 AI 对数字安全构成的威胁发布公开警告，这类表态并不常见。PBS 报道称，警告指向 AI 能力被用于攻击性用途的风险。",
+          "body_en": "The National Security Agency issued a rare public warning about AI's threat to digital security, according to PBS. The alert points to the risk of AI capabilities being turned to offensive use.",
+          "ref": 86,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5"
+        },
+        {
+          "title_zh": "FAA 已付费的 AI 初创，政府还想持股至多10%",
+          "title_en": "Government eyes up to 10% stake in the AI startup FAA already pays",
+          "body_zh": "TechCrunch 报道，一家正帮 FAA 梳理空中交通的 AI 初创公司，政府有机会持有其至多10%的股份。这是在2027年前挤进来的又一项政府入股。",
+          "body_en": "TechCrunch reports the government has a shot at owning up to 10% of an AI startup the FAA already pays to help untangle air traffic. It's one more state stake squeezed in before 2027.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+        },
+        {
+          "title_zh": "2026年新增近190家独角兽，AI 点燃投资热",
+          "title_en": "Nearly 190 new unicorns minted in 2026, fueled by AI",
+          "body_zh": "TechCrunch 统计，2026年有近190家初创公司跨过独角兽门槛，AI 是主要推手，几乎每个月都有新面孔。报道同时列出全年名单。",
+          "body_en": "TechCrunch counts nearly 190 startups that crossed the unicorn threshold in 2026, with AI driving the frenzy and new names appearing almost monthly. The outlet published the full list.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        },
+        {
+          "title_zh": "AI 审稿：是诚实错误还是造假？",
+          "title_en": "AI audits of scientific papers raise fraud questions",
+          "body_zh": "《科学》杂志报道，用 AI 审查科研论文的做法正在引发一连串疑问：查出的问题究竟是无心之失还是学术造假。这套工具的可信度与判定标准尚待厘清。",
+          "body_en": "Science reports that AI audits of scientific papers are raising a host of questions over whether flagged problems are honest errors or fraud. The reliability and standards of such tools remain unsettled.",
+          "ref": 3,
+          "source": "Hacker News",
+          "tag": "AI",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "克什米尔村庄遭雪崩掩埋，至少60人死亡",
+          "title_en": "Avalanche buries Kashmir village, killing at least 60",
+          "body_zh": "BBC 报道，克什米尔一处村庄被雪崩掩埋，至少60人遇难。当地部长称，极端天气使遗体搜寻工作“十分困难”。",
+          "body_en": "An avalanche buried a village in Kashmir, killing at least 60 people, the BBC reports. A local minister said extreme weather is making the recovery of bodies \"proving difficult.\"",
+          "ref": 41,
+          "source": "BBC World",
+          "tag": "灾害",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "特朗普将加拿大汽车关税提至35%",
+          "title_en": "Trump raises tariffs on Canadian cars and parts to 35%",
+          "body_zh": "白宫宣布，将加拿大乘用车及汽车零部件关税从25%上调至35%，重新点燃两国贸易战，但未达到此前威胁的翻倍水平。专家称，此举可能扰乱全球第二大汽车产业带。",
+          "body_en": "The White House raised tariffs on Canadian passenger vehicles and auto parts to 35% from 25%, reigniting the trade war but stopping short of the doubling Trump had threatened. Experts say the levies could disrupt North America's auto sector, the world's second-largest after China.",
+          "ref": 50,
+          "source": "The Guardian World",
+          "tag": "贸易",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "title_zh": "英国新法：2008年后出生者终身不得买烟",
+          "title_en": "UK enacts law banning tobacco sales to anyone born after 2008",
+          "body_zh": "英国一项新法正式生效，禁止向2008年以后出生的人销售香烟及其他烟草制品，目标是造就“无烟一代”。AP 与《卫报》均将其称为里程碑式立法。",
+          "body_en": "A new UK law took effect barring the sale of cigarettes and other tobacco products to anyone born after 2008, aiming to create a \"smoke-free generation.\" AP and The Guardian called it landmark legislation.",
+          "ref": 83,
+          "source": "Google News World",
+          "tag": "社会",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5"
+        },
+        {
+          "title_zh": "加州风暴致玫瑰游行推迟，洛杉矶遭龙卷风",
+          "title_en": "California storms postpone Rose Parade; tornado hits LA",
+          "body_zh": "持续暴雨与强风席卷加州，国家气象局警告南加州沿海可能出现危及生命的山洪，官方因此推迟了年度玫瑰游行。BBC 报道称，洛杉矶还遭遇了龙卷风。",
+          "body_en": "Relentless rain and high winds battered California, with the National Weather Service warning of life-threatening flash flooding along the southern coast, prompting officials to postpone the annual Rose Parade. The BBC reports a tornado also hit Los Angeles.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "灾害",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+        },
+        {
+          "title_zh": "孟加拉虎队加时胜乌鸦，锁定美联北区冠军",
+          "title_en": "Bengals clinch AFC North with OT win over Ravens",
+          "body_zh": "乔·伯罗传出410码、4次达阵，包括加时赛还剩7分07秒时给安德烈·约西瓦斯的8码达阵，辛辛那提孟加拉虎37比30加时击败巴尔的摩乌鸦。乌鸦在最后不到一分钟出现掉球，再次晚节不保。",
+          "body_en": "Joe Burrow threw for 410 yards and four touchdowns, including an 8-yard score to Andrei Iosivas with 7:07 left in overtime, as the Cincinnati Bengals beat the Baltimore Ravens 37-30. The Ravens fumbled with under a minute to go, another late collapse.",
+          "ref": 59,
+          "source": "The Guardian Sport",
+          "tag": "体育",
+          "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "中国2026年电影总票房341.1亿元（新华社）。",
+    "蔚来全年交付超40万辆创历史新高，零跑全球交付1,003,337辆（IT之家）。",
+    "特朗普签署法案，禁止预测市场就战争与死亡下注（The Verge）。"
+  ],
+  "quick_en": [
+    "China's 2026 box office totaled 34.11 billion yuan, per Xinhua.",
+    "NIO delivered over 400,000 vehicles in 2026, a record; Leapmotor shipped 1,003,337 globally (IT之家).",
+    "Trump signed a law barring prediction markets from offering wagers on war and death (The Verge)."
+  ]
+}
