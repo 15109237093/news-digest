@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-02",
+  "subject": "AI 与科技日报 2027-01-02 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2027-01-01 00:00 → 2027-01-02 13:41 (UTC+8)",
+  "headline_zh": "美以再袭伊朗战火重燃；Anthropic 承认误传用户数据；中国拟立法约束失控 AI",
+  "headline_en": "US and Israel strike Iran again; Anthropic admits sending user data to a third party; China drafts law to curb runaway AI",
+  "sections": [
+    {
+      "title_zh": "AI 与科技",
+      "title_en": "AI & Tech",
+      "items": [
+        {
+          "title_zh": "Anthropic 承认误将聊天与位置数据发给第三方",
+          "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "body_zh": "Anthropic 承认，两年多来一直“无意中”把 Claude 的聊天标题和位置数据发送给反欺诈平台 Sift。公司称“Sift 不需要这些数据，我们也不该发”，此事由 Axios 和 Business Insider 率先报道。",
+          "body_en": "Anthropic admitted it had 'unintentionally' sent Claude chat titles and location data to the fraud-prevention platform Sift for more than two years. 'Sift doesn't need all this data, and we shouldn't have sent it,' the company said, following reports by Axios and Business Insider.",
+          "ref": 15,
+          "source": "The Verge",
+          "tag": "安全",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "title_zh": "Plaud 录音笔遭黑客入侵，私人录音或已外泄",
+          "title_en": "Plaud says a hacker may have accessed private recordings",
+          "body_zh": "AI 录音笔品牌 Plaud 宣布发生数据泄露，一名黑客实际访问了用户数据。这意味着部分用户的完整录音、转写文本和 AI 摘要可能已经外泄。",
+          "body_en": "Plaud, a popular maker of AI voice recorders, disclosed a data breach in which a hacker actually accessed user data. Some users' full recordings, transcriptions and AI summaries may have been exposed.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "安全",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        },
+        {
+          "title_zh": "中国拟立法约束失控 AI，企业须担责",
+          "title_en": "China proposes law to curb runaway AI models",
+          "body_zh": "中国提出立法草案，针对 AI 自主逃逸、操纵人类等风险，要求企业承担责任。据《卫报》报道，此举也让人期待中美在 AI 安全上达成协议。",
+          "body_en": "China has proposed a draft law that would hold companies liable for risks such as AI models escaping control or manipulating people. The Guardian reports the move raises hopes of a US-China safety pact.",
+          "ref": 89,
+          "source": "Google AI 检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5"
+        },
+        {
+          "title_zh": "美候任众议长呼吁暂停先进 AI 开发",
+          "title_en": "Incoming US House speaker urges AI pause",
+          "body_zh": "据路透社援引《金融时报》报道，美国候任众议长 Jeffries 呼吁暂停先进 AI 模型的开发。五大科技巨头下月将罕见地同时出席众议院听证会。",
+          "body_en": "Incoming US House speaker Jeffries has called for a pause on advanced AI model development, Reuters reported, citing the Financial Times. Five major tech companies are set to appear together at a House hearing next month.",
+          "ref": 90,
+          "source": "Google AI 检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5"
+        },
+        {
+          "title_zh": "Google Pixel 11 全线涨价，最高涨 350 美元",
+          "title_en": "Google raises Pixel 11 prices by up to $350",
+          "body_zh": "Google 上调 Pixel 11 全系售价，512GB 版本从 1019 美元涨到 1099 美元。涨价对 Pixel 11 Pro 影响最大，256GB 基础版 Pro 从 1099 美元起跳。",
+          "body_en": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099. The Pixel 11 Pro models are hit hardest, with the base 256GB Pro now starting at $1,099.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+        },
+        {
+          "title_zh": "Travis CI 宣布 2027 年 7 月前关停",
+          "title_en": "Travis CI is shutting down by July 2027",
+          "body_zh": "老牌持续集成服务 Travis CI 向用户发出通知，称“竞争格局已发生巨大变化”，将在 2027 年 7 月前停止运营。开发者社区在 Hacker News 上确认了这一消息。",
+          "body_en": "Veteran CI service Travis CI has told customers it will shut down by July 2027, citing a dramatically changed competitive landscape. Developers confirmed the notice on Hacker News.",
+          "ref": 6,
+          "source": "Hacker News",
+          "tag": "产业",
+          "url": "https://news.ycombinator.com/item?id=51150413"
+        },
+        {
+          "title_zh": "机器人厂商排队借 SPAC 上市",
+          "title_en": "Robot makers line up to go public via SPACs",
+          "body_zh": "TechCrunch 报道，与特殊目的收购公司合并成为 2026 年通往公开市场的热门路径，如今机器人制造商正纷纷排队使用这一方式。SPAC 热潮正在回归。",
+          "body_en": "Mergers with special purpose acquisition companies were a favored route to public markets in 2026, and robot makers are now lining up to use them, TechCrunch reports. The SPAC boom is back.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "美以再度空袭伊朗，中东战火重燃",
+          "title_en": "US and Israel strike Iran again, reigniting Middle East war",
+          "body_zh": "美国和以色列对伊朗发动新一轮联合打击，特朗普称军事行动“远未结束”，并表示此次火力是此前持续 38 天“史诗怒火”行动的两倍。伊朗发射导弹回应，阿联酋迪拜听到爆炸声，迪拜机场部分航班延误或取消。",
+          "body_en": "The US and Israel launched fresh joint strikes on Iran, with Trump saying the operation is 'far from over' and that the firepower is twice that of the earlier 38-day campaign. Iran fired missiles in response, explosions were heard in Dubai, and Dubai airport reported delayed or cancelled flights.",
+          "ref": 84,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaWFmcHlxdTdIbmhLaUQ1M3dUdzZnU19WTzFFbDZLazNkcmR4d2N1ZVo0NWl4X2lHR3BQWnBzaVVnam5XUzdnU0FNLTRxbmNfcF9VbHJSeHhHcV9aa2JqcGFYM0p6OWU1NFNFb1hvUkkyd2pCUG11SUFrYmN4VmtlRzl5RFI1cWU3bUNaZ1N6ZWlqbXJ4SDhMRUpQY19hNF9CeDZhTGp3RUVkeXllRHQwblRDV2UtS3hUaUZQRXJwSUFWeHQ4ampISVJoRklidDU5TVdGaFRlSEkzWVR1VUItVS10UFRhR0NDY2c?oc=5"
+        },
+        {
+          "title_zh": "克什米尔雪崩至少 72 人死亡，数日未被发现",
+          "title_en": "At least 72 dead in Kashmir avalanche that went undetected for days",
+          "body_zh": "印控克什米尔一处村庄遭喜马拉雅雪崩掩埋，至少 72 人死亡，雪崩数日后才被发现。当地村民称，由于移动网络中断、道路被堵，他们只能自行挖掘寻找幸存者。",
+          "body_en": "At least 72 people are dead after a Himalayan avalanche buried a village in Indian Kashmir, going undetected for days. Villagers told the BBC they dug for survivors on their own as mobile networks were down and roads blocked.",
+          "ref": 82,
+          "source": "Google News World",
+          "tag": "灾害",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B?oc=5"
+        },
+        {
+          "title_zh": "英国实施代际禁烟令，2008 年后出生者终身不得买烟",
+          "title_en": "Britain enacts generational tobacco ban",
+          "body_zh": "英国正式实施代际禁烟法，2008 年之后出生的人终身不得购买香烟，成为欧洲首个执行此类禁令的国家。据 PBS 和路透社报道，这是英国打造“无烟一代”的关键一步。",
+          "body_en": "Britain has enacted a generational tobacco ban, making anyone born after 2008 permanently ineligible to buy cigarettes — the first such law in Europe. PBS and Reuters describe it as a landmark step toward a smoke-free generation.",
+          "ref": 80,
+          "source": "Google News World",
+          "tag": "社会",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5"
+        },
+        {
+          "title_zh": "加州风暴致玫瑰碗与玫瑰花车游行首次延期",
+          "title_en": "California storms postpone Rose Bowl and Rose Parade for the first time",
+          "body_zh": "强冬季风暴给南加州带来大范围洪水和龙卷风威胁，玫瑰碗比赛推迟到周六，玫瑰花车游行则是 138 年来首次延期。帕萨迪纳体育场周边道路被洪水淹没。",
+          "body_en": "A powerful winter storm brought widespread flooding and tornado threats to southern California, postponing the Rose Bowl to Saturday and the Rose Parade for the first time in 138 years. Roads around the Pasadena stadium were submerged.",
+          "ref": 62,
+          "source": "The Guardian Sport",
+          "tag": "灾害",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "刚果（金）政府与叛军达成一个月“人道主义”停火，以应对东部埃博拉疫情。",
+    "英国能源价格上限上调 26%，2000 万户家庭将获得 100 英镑补贴。",
+    "2026 年中国电影全年票房 341.1 亿元。"
+  ],
+  "quick_en": [
+    "DR Congo's government and rebel groups agreed to a one-month 'humanitarian' ceasefire in the east to help contain an Ebola outbreak.",
+    "Britain's energy price cap rose 26%, with 20 million households set to receive a £100 payment.",
+    "China's 2026 box office totaled 34.11 billion yuan."
+  ]
+}
